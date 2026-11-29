@@ -1630,6 +1630,14 @@ SUMMARY:✅ Publié : 1er Marché de Noël de Genouillé : fête et motos au pro
 DESCRIPTION:Genouillé troque ses sapins contre des moteurs vrombissants pour un premier Marché de Noël qui ne ressemble à aucun autr
 END:VEVENT
 BEGIN:VEVENT
+UID:f6198134f7cbd9f8e160d4509fafc018@poster.kultureouest.fr
+DTSTAMP:20261129T071400Z
+DTSTART;TZID=Europe/Paris:20261129T081400
+DTEND;TZID=Europe/Paris:20261129T084400
+SUMMARY:📣 Post réseaux : Concert de Noël à Tonnay-Charente : la chorale ChanteRives fait ses adieux en musique
+DESCRIPTION:Les chants de Noël résonneront sous les voûtes de l'église Saint-Étienne pour une après-midi toute en douceur et en émot
+END:VEVENT
+BEGIN:VEVENT
 UID:d91c46f93562115bd408c5f5f2116da0@poster.kultureouest.fr
 DTSTAMP:20261130T043700Z
 DTSTART;TZID=Europe/Paris:20261130T053700
