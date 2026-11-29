@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1063964801a759be95413c5e9e2a3b14@poster.kultureouest.fr
-DTSTAMP:20260831T100500Z
-DTSTART;TZID=Europe/Paris:20260831T120500
-DTEND;TZID=Europe/Paris:20260831T123500
-SUMMARY:✅ Publié : Jour de Fête à Échillais : repas dansant et retraite aux flambeaux le 29 août
-DESCRIPTION:Échillais met les petits plats dans les grands pour une journée entière dédiée à la convivialité et aux retrouvailles es
-END:VEVENT
-BEGIN:VEVENT
 UID:bb253010c553db8e296eb6febc3ac073@poster.kultureouest.fr
 DTSTAMP:20260831T155300Z
 DTSTART;TZID=Europe/Paris:20260831T175300
