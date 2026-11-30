@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e74dfd9556efc5011622d9e0f9a99d47@poster.kultureouest.fr
-DTSTAMP:20260901T040900Z
-DTSTART;TZID=Europe/Paris:20260901T060900
-DTEND;TZID=Europe/Paris:20260901T063900
-SUMMARY:✅ Publié : Randonnée Gourmande de l'Estuaire à Port-des-Barques
-DESCRIPTION:Le temps d'une soirée d'été\, l'estuaire de la Charente se pare de ses plus belles lumières pour une randonnée pas comme 
-END:VEVENT
-BEGIN:VEVENT
 UID:eac4cdb23b0082f244fb91217c7897b7@poster.kultureouest.fr
 DTSTAMP:20260901T082500Z
 DTSTART;TZID=Europe/Paris:20260901T102500
