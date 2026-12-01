@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5999057e0ffb239e961393fc7283ffd3@poster.kultureouest.fr
-DTSTAMP:20260902T163000Z
-DTSTART;TZID=Europe/Paris:20260902T183000
-DTEND;TZID=Europe/Paris:20260902T190000
-SUMMARY:✅ Publié : Palm Fest 2026 à La Palmyre : rock\, électro et coucher de soleil sur la Côte Sauvage
-DESCRIPTION:Le temps d'un dernier week-end d'été\, la Côte Sauvage vibre au rythme du Palm Fest.
-END:VEVENT
-BEGIN:VEVENT
 UID:4f085b6386d1e5b2b6d53da455defad4@poster.kultureouest.fr
 DTSTAMP:20260902T193200Z
 DTSTART;TZID=Europe/Paris:20260902T213200
