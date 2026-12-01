@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d75256521159afae172c090802eb3c1@poster.kultureouest.fr
-DTSTAMP:20260902T101500Z
-DTSTART;TZID=Europe/Paris:20260902T121500
-DTEND;TZID=Europe/Paris:20260902T124500
-SUMMARY:✅ Publié : Forum des Associations de Soubise : rendez-vous le 5 septembre 2026
-DESCRIPTION:La rentrée approche et Soubise réunit tout son tissu associatif en une seule journée !
-END:VEVENT
-BEGIN:VEVENT
 UID:5999057e0ffb239e961393fc7283ffd3@poster.kultureouest.fr
 DTSTAMP:20260902T163000Z
 DTSTART;TZID=Europe/Paris:20260902T183000
