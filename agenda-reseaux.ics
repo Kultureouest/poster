@@ -1550,6 +1550,14 @@ SUMMARY:✅ Publié : Concert Allegria Gospel à Saint-Nazaire-sur-Charente
 DESCRIPTION:Sous le clocher de Saint-Nazaire-sur-Charente\, les voix du chœur Allegria Gospel promettent un moment de pure émotion en
 END:VEVENT
 BEGIN:VEVENT
+UID:a3db5088c6e4384e0cead1a94bffb294@poster.kultureouest.fr
+DTSTAMP:20261202T154100Z
+DTSTART;TZID=Europe/Paris:20261202T164100
+DTEND;TZID=Europe/Paris:20261202T171100
+SUMMARY:📣 Post réseaux : Idées cadeaux solidaires pour Noël à l'Espace Nature – Boutique LPO de Rochefort
+DESCRIPTION:Et si vos cadeaux de Noël faisaient aussi du bien à la planète ? À Rochefort\, l'Espace Nature – Boutique LPO ouvre ses p
+END:VEVENT
+BEGIN:VEVENT
 UID:a073470461c91a3d58abc43ba91dd256@poster.kultureouest.fr
 DTSTAMP:20261203T171400Z
 DTSTART;TZID=Europe/Paris:20261203T181400
