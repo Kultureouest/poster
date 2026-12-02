@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bedf9375cb821d9c247d49cb5138974a@poster.kultureouest.fr
-DTSTAMP:20260903T043100Z
-DTSTART;TZID=Europe/Paris:20260903T063100
-DTEND;TZID=Europe/Paris:20260903T070100
-SUMMARY:✅ Publié : Rando de l'Estuaire : balade gourmande semi-nocturne à Port-des-Barques
-DESCRIPTION:Quand le soleil plonge dans l'estuaire de la Charente\, Port-des-Barques invite à une balade pas comme les autres\, entre 
-END:VEVENT
-BEGIN:VEVENT
 UID:4e6a82d3877199ff3ac876cf1a501f76@poster.kultureouest.fr
 DTSTAMP:20260903T073800Z
 DTSTART;TZID=Europe/Paris:20260903T093800
