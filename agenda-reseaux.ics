@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d8dec2b16a1329a7411968c34dc75aad@poster.kultureouest.fr
-DTSTAMP:20260903T103200Z
-DTSTART;TZID=Europe/Paris:20260903T123200
-DTEND;TZID=Europe/Paris:20260903T130200
-SUMMARY:✅ Publié : Bourse de Fouras 2026 : le rendez-vous des passionnés de véhicules de collection
-DESCRIPTION:Amateurs de belles carrosseries et de pièces rares\, rendez-vous au bord de l'océan pour un week-end qui sent bon l'essen
-END:VEVENT
-BEGIN:VEVENT
 UID:9fc3fc82fdea40c4ed852de5e833f662@poster.kultureouest.fr
 DTSTAMP:20260903T163300Z
 DTSTART;TZID=Europe/Paris:20260903T183300
