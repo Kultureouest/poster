@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9fc3fc82fdea40c4ed852de5e833f662@poster.kultureouest.fr
-DTSTAMP:20260903T163300Z
-DTSTART;TZID=Europe/Paris:20260903T183300
-DTEND;TZID=Europe/Paris:20260903T190300
-SUMMARY:✅ Publié : Saison 2026/27 du Théâtre de la Coupe d'Or : rendez-vous à Rochefort
-DESCRIPTION:🎭 Envie de préparer vos soirées théâtre à l'avance ? Le Théâtre de la Coupe d'Or de Rochefort lève le voile sur sa nouve
-END:VEVENT
-BEGIN:VEVENT
 UID:1773b1051f987741bf400536a257c434@poster.kultureouest.fr
 DTSTAMP:20260903T193200Z
 DTSTART;TZID=Europe/Paris:20260903T213200
