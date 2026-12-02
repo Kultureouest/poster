@@ -1597,4 +1597,12 @@ DTEND;TZID=Europe/Paris:20261210T122500
 SUMMARY:📣 Post réseaux : La formidable aventure du Reggae Sun Ska racontée par Fred Lachaize à Rochefort
 DESCRIPTION:Partez à la découverte des coulisses d'un festival mythique\, racontées par l'un de ses fondateurs.
 END:VEVENT
+BEGIN:VEVENT
+UID:637955cb37080922024adea5c2e6e0ac@poster.kultureouest.fr
+DTSTAMP:20261214T045500Z
+DTSTART;TZID=Europe/Paris:20261214T055500
+DTEND;TZID=Europe/Paris:20261214T062500
+SUMMARY:📣 Post réseaux : Festivités de Noël à La Tremblade 2026 : marché\, animations et Féérie de Noël au port
+DESCRIPTION:Le port de La Tremblade enfile ses habits de lumière et de fête pour deux semaines de magie hivernale au bord de la Seud
+END:VEVENT
 END:VCALENDAR
