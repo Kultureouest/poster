@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:43105df854987a99b5323176bdd29551@poster.kultureouest.fr
-DTSTAMP:20260904T163200Z
-DTSTART;TZID=Europe/Paris:20260904T183200
-DTEND;TZID=Europe/Paris:20260904T190200
-SUMMARY:✅ Publié : La Noche Caliente : soirée dansante à La Minda d'Échillais
-DESCRIPTION:🔥 La rentrée s'annonce chaude à Échillais : La Minda enflamme son dancefloor le temps d'une soirée 100% caliente.
-END:VEVENT
-BEGIN:VEVENT
 UID:a7e1099f3907d5ee9778feb5247826c9@poster.kultureouest.fr
 DTSTAMP:20260904T183200Z
 DTSTART;TZID=Europe/Paris:20260904T203200
