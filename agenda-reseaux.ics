@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:317aae44478d5ed511cab295cc1bc79b@poster.kultureouest.fr
-DTSTAMP:20260905T103000Z
-DTSTART;TZID=Europe/Paris:20260905T123000
-DTEND;TZID=Europe/Paris:20260905T130000
-SUMMARY:✅ Publié : Selathlon 2026 : le raid multisports insolite d'Ars-en-Ré
-DESCRIPTION:Et si votre prochain défi sportif se jouait les pieds dans le sel et les mains sur la pagaie ?
-END:VEVENT
-BEGIN:VEVENT
 UID:8c3d6dba23752d426cc89fc0d465168d@poster.kultureouest.fr
 DTSTAMP:20260905T163000Z
 DTSTART;TZID=Europe/Paris:20260905T183000
