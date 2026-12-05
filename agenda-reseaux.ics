@@ -1478,6 +1478,14 @@ SUMMARY:📣 Post réseaux : La formidable aventure du Reggae Sun Ska racontée 
 DESCRIPTION:Partez à la découverte des coulisses d'un festival mythique\, racontées par l'un de ses fondateurs.
 END:VEVENT
 BEGIN:VEVENT
+UID:5adf8e0be210fed4f0c857cd91ed6621@poster.kultureouest.fr
+DTSTAMP:20261211T051500Z
+DTSTART;TZID=Europe/Paris:20261211T061500
+DTEND;TZID=Europe/Paris:20261211T064500
+SUMMARY:📣 Post réseaux : Concert de Noël Port-des-Barques 2026 : la Chorale Jean Deré à la chapelle
+DESCRIPTION:La douceur des chants de Noël s'invite à Port-des-Barques pour une parenthèse musicale avant les fêtes.
+END:VEVENT
+BEGIN:VEVENT
 UID:637955cb37080922024adea5c2e6e0ac@poster.kultureouest.fr
 DTSTAMP:20261214T045500Z
 DTSTART;TZID=Europe/Paris:20261214T055500
