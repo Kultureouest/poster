@@ -1485,4 +1485,12 @@ DTEND;TZID=Europe/Paris:20261214T062500
 SUMMARY:📣 Post réseaux : Festivités de Noël à La Tremblade 2026 : marché\, animations et Féérie de Noël au port
 DESCRIPTION:Le port de La Tremblade enfile ses habits de lumière et de fête pour deux semaines de magie hivernale au bord de la Seud
 END:VEVENT
+BEGIN:VEVENT
+UID:301fc5bd1bbef200cadb1a205ccfaf1b@poster.kultureouest.fr
+DTSTAMP:20261215T051500Z
+DTSTART;TZID=Europe/Paris:20261215T061500
+DTEND;TZID=Europe/Paris:20261215T064500
+SUMMARY:📣 Post réseaux : Noël à Port-des-Barques : calèche et Père Noël attendent petits et grands
+DESCRIPTION:À Port-des-Barques\, la magie de Noël s'installe dès la mi-décembre\, pour le plus grand bonheur des familles.
+END:VEVENT
 END:VCALENDAR
