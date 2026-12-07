@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:884b999aa8bc53eef9d6fb2f8372b4b2@poster.kultureouest.fr
-DTSTAMP:20260908T102900Z
-DTSTART;TZID=Europe/Paris:20260908T122900
-DTEND;TZID=Europe/Paris:20260908T125900
-SUMMARY:✅ Publié : Course de Cagouilles à Saint-Jean-d'Angély : une journée pour l'éloge de la lenteur
-DESCRIPTION:À Saint-Jean-d'Angély\, la lenteur devient un sport et les escargots des champions\, le temps d'une journée hors du temps.
-END:VEVENT
-BEGIN:VEVENT
 UID:65b3325a0976e8cb3e931fa33fc27fe0@poster.kultureouest.fr
 DTSTAMP:20260908T161000Z
 DTSTART;TZID=Europe/Paris:20260908T181000
