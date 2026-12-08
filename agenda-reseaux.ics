@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5d725c7abfb46d851fea7ab2fff2641e@poster.kultureouest.fr
-DTSTAMP:20260909T103200Z
-DTSTART;TZID=Europe/Paris:20260909T123200
-DTEND;TZID=Europe/Paris:20260909T130200
-SUMMARY:✅ Publié : Festival 1\, 2\, 3 Solos : le cirque et le clown à l'honneur à Périgny
-DESCRIPTION:🎪 Le mois de septembre s'ouvre en fanfare à Périgny\, entre rires\, poésie et prouesses circassiennes !
-END:VEVENT
-BEGIN:VEVENT
 UID:0cca820fe709dc07a5f78735e991b160@poster.kultureouest.fr
 DTSTAMP:20260909T160300Z
 DTSTART;TZID=Europe/Paris:20260909T180300
