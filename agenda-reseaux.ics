@@ -1390,6 +1390,14 @@ SUMMARY:✅ Publié : Marché de Noël de Moëze 2026 : artisans\, gourmandises 
 DESCRIPTION:Le village de Moëze se pare de ses habits de fête le temps d'une journée gourmande et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:3d8fbb89eaa4307b6245f183c4bda7ab@poster.kultureouest.fr
+DTSTAMP:20261209T053000Z
+DTSTART;TZID=Europe/Paris:20261209T063000
+DTEND;TZID=Europe/Paris:20261209T070000
+SUMMARY:📣 Post réseaux : Bourse de Noël à Port-des-Barques : chinez malin pour une bonne cause
+DESCRIPTION:Envie de dénicher le cadeau parfait sous le sapin tout en soutenant une belle cause ? Rendez-vous à Port-des-Barques pou
+END:VEVENT
+BEGIN:VEVENT
 UID:aff292be63385fd80f5f4651c7378aef@poster.kultureouest.fr
 DTSTAMP:20261210T105500Z
 DTSTART;TZID=Europe/Paris:20261210T115500
