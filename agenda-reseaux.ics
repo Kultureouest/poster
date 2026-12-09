@@ -1414,6 +1414,14 @@ SUMMARY:📣 Post réseaux : Concert de Noël Port-des-Barques 2026 : la Chorale
 DESCRIPTION:La douceur des chants de Noël s'invite à Port-des-Barques pour une parenthèse musicale avant les fêtes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0ce9746004ffda4decc246056c048691@poster.kultureouest.fr
+DTSTAMP:20261212T053000Z
+DTSTART;TZID=Europe/Paris:20261212T063000
+DTEND;TZID=Europe/Paris:20261212T070000
+SUMMARY:📣 Post réseaux : La Belle Brocante du Gabut anime le port de La Rochelle avant les fêtes
+DESCRIPTION:Le port de La Rochelle se transforme en terrain de chasse pour chineurs avertis le temps d'un dimanche matin.
+END:VEVENT
+BEGIN:VEVENT
 UID:637955cb37080922024adea5c2e6e0ac@poster.kultureouest.fr
 DTSTAMP:20261214T045500Z
 DTSTART;TZID=Europe/Paris:20261214T055500
