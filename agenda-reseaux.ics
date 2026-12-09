@@ -1437,4 +1437,12 @@ DTEND;TZID=Europe/Paris:20261215T064500
 SUMMARY:📣 Post réseaux : Noël à Port-des-Barques : calèche et Père Noël attendent petits et grands
 DESCRIPTION:À Port-des-Barques\, la magie de Noël s'installe dès la mi-décembre\, pour le plus grand bonheur des familles.
 END:VEVENT
+BEGIN:VEVENT
+UID:4e542dd70199b4c946f1a039228f6ba8@poster.kultureouest.fr
+DTSTAMP:20261216T163000Z
+DTSTART;TZID=Europe/Paris:20261216T173000
+DTEND;TZID=Europe/Paris:20261216T180000
+SUMMARY:📣 Post réseaux : Soirée Pull Moche de Noël à Colette du Marché\, La Rochelle
+DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
+END:VEVENT
 END:VCALENDAR
