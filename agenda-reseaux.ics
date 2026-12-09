@@ -1445,4 +1445,12 @@ DTEND;TZID=Europe/Paris:20261216T180000
 SUMMARY:📣 Post réseaux : Soirée Pull Moche de Noël à Colette du Marché\, La Rochelle
 DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
 END:VEVENT
+BEGIN:VEVENT
+UID:dcebcb699e39d3db2f312b8cc463bba0@poster.kultureouest.fr
+DTSTAMP:20270109T053000Z
+DTSTART;TZID=Europe/Paris:20270109T063000
+DTEND;TZID=Europe/Paris:20270109T070000
+SUMMARY:📣 Post réseaux : Vide-grenier de l'association Défi pour Elles à Dolus-d'Oléron
+DESCRIPTION:Envie de bien démarrer 2027 en chinant de bonnes affaires ou en vidant vos placards ? Rendez-vous à Dolus-d'Oléron pour 
+END:VEVENT
 END:VCALENDAR
