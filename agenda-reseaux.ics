@@ -1422,6 +1422,14 @@ SUMMARY:📣 Post réseaux : Concert de Noël Port-des-Barques 2026 : la Chorale
 DESCRIPTION:La douceur des chants de Noël s'invite à Port-des-Barques pour une parenthèse musicale avant les fêtes.
 END:VEVENT
 BEGIN:VEVENT
+UID:fe33077fb53aaf149afec1f39ff06cbd@poster.kultureouest.fr
+DTSTAMP:20261211T111600Z
+DTSTART;TZID=Europe/Paris:20261211T121600
+DTEND;TZID=Europe/Paris:20261211T124600
+SUMMARY:📣 Post réseaux : Braderie de la Médiathèque de Marennes-Hiers-Brouage : des trésors à petit prix avant Noël
+DESCRIPTION:Offrez une seconde vie à la culture à l'approche des fêtes ! La Médiathèque de Marennes-Hiers-Brouage organise sa grande
+END:VEVENT
+BEGIN:VEVENT
 UID:0ce9746004ffda4decc246056c048691@poster.kultureouest.fr
 DTSTAMP:20261212T053000Z
 DTSTART;TZID=Europe/Paris:20261212T063000
