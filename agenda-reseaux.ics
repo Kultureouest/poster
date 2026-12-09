@@ -1398,6 +1398,14 @@ SUMMARY:✅ Publié : Bourse de Noël à Port-des-Barques : chinez malin pour un
 DESCRIPTION:Envie de dénicher le cadeau parfait sous le sapin tout en soutenant une belle cause ? Rendez-vous à Port-des-Barques pou
 END:VEVENT
 BEGIN:VEVENT
+UID:08e9dada17ef1b2ec84df185c42924da@poster.kultureouest.fr
+DTSTAMP:20261209T113000Z
+DTSTART;TZID=Europe/Paris:20261209T123000
+DTEND;TZID=Europe/Paris:20261209T130000
+SUMMARY:📣 Post réseaux : Concert de Noël baroque à Rochefort : Tempêtes & Passions
+DESCRIPTION:À l'approche de Noël\, laissez-vous emporter par la fougue de la musique baroque à Rochefort.
+END:VEVENT
+BEGIN:VEVENT
 UID:aff292be63385fd80f5f4651c7378aef@poster.kultureouest.fr
 DTSTAMP:20261210T105500Z
 DTSTART;TZID=Europe/Paris:20261210T115500
