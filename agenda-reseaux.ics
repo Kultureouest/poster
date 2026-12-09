@@ -1453,4 +1453,12 @@ DTEND;TZID=Europe/Paris:20270109T070000
 SUMMARY:📣 Post réseaux : Vide-grenier de l'association Défi pour Elles à Dolus-d'Oléron
 DESCRIPTION:Envie de bien démarrer 2027 en chinant de bonnes affaires ou en vidant vos placards ? Rendez-vous à Dolus-d'Oléron pour 
 END:VEVENT
+BEGIN:VEVENT
+UID:3c612d0078c7ef2a828a47089816d4d2@poster.kultureouest.fr
+DTSTAMP:20270109T163000Z
+DTSTART;TZID=Europe/Paris:20270109T173000
+DTEND;TZID=Europe/Paris:20270109T180000
+SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
+DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
+END:VEVENT
 END:VCALENDAR
