@@ -1446,6 +1446,14 @@ SUMMARY:📣 Post réseaux : Soirée Pull Moche de Noël à Colette du Marché\,
 DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
 END:VEVENT
 BEGIN:VEVENT
+UID:46077399041ac46429161e3cf93bec5b@poster.kultureouest.fr
+DTSTAMP:20261218T052600Z
+DTSTART;TZID=Europe/Paris:20261218T062600
+DTEND;TZID=Europe/Paris:20261218T065600
+SUMMARY:📣 Post réseaux : Berlin Berlin - Saison théâtrale filmée à La Gripperie-Saint-Symphorien
+DESCRIPTION:Le rire s'invite au cœur du village pour une après-midi placée sous le signe du théâtre et de la bonne humeur.
+END:VEVENT
+BEGIN:VEVENT
 UID:dcebcb699e39d3db2f312b8cc463bba0@poster.kultureouest.fr
 DTSTAMP:20270109T053000Z
 DTSTART;TZID=Europe/Paris:20270109T063000
