@@ -1390,6 +1390,14 @@ SUMMARY:📣 Post réseaux : La formidable aventure du Reggae Sun Ska racontée 
 DESCRIPTION:Partez à la découverte des coulisses d'un festival mythique\, racontées par l'un de ses fondateurs.
 END:VEVENT
 BEGIN:VEVENT
+UID:8232c1555ef9b04aafce2e8c0814826d@poster.kultureouest.fr
+DTSTAMP:20261210T162600Z
+DTSTART;TZID=Europe/Paris:20261210T172600
+DTEND;TZID=Europe/Paris:20261210T175600
+SUMMARY:📣 Post réseaux : Marché de Noël de Soubise : 20 ans de magie festive
+DESCRIPTION:Soubise s'habille de guirlandes et de sapins pour une édition toute particulière : les 20 ans de son Marché de Noël !
+END:VEVENT
+BEGIN:VEVENT
 UID:5adf8e0be210fed4f0c857cd91ed6621@poster.kultureouest.fr
 DTSTAMP:20261211T051500Z
 DTSTART;TZID=Europe/Paris:20261211T061500
