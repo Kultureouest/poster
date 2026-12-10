@@ -1390,6 +1390,14 @@ SUMMARY:✅ Publié : Marché de Noël de Soubise : 20 ans de magie festive
 DESCRIPTION:Soubise s'habille de guirlandes et de sapins pour une édition toute particulière : les 20 ans de son Marché de Noël !
 END:VEVENT
 BEGIN:VEVENT
+UID:ca4531655987e0b66b729a1665f1324c@poster.kultureouest.fr
+DTSTAMP:20261210T204900Z
+DTSTART;TZID=Europe/Paris:20261210T214900
+DTEND;TZID=Europe/Paris:20261210T221900
+SUMMARY:📣 Post réseaux : Marché de créateurs Saintes 2026 : La Fête à Nono fête ses 3 ans
+DESCRIPTION:À l'approche de Noël\, Saintes se transforme en vitrine du savoir-faire local le temps d'un week-end chaleureux et engagé
+END:VEVENT
+BEGIN:VEVENT
 UID:5adf8e0be210fed4f0c857cd91ed6621@poster.kultureouest.fr
 DTSTAMP:20261211T051500Z
 DTSTART;TZID=Europe/Paris:20261211T061500
