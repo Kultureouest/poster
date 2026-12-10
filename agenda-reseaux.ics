@@ -1414,6 +1414,14 @@ SUMMARY:📣 Post réseaux : Braderie de la Médiathèque de Marennes-Hiers-Brou
 DESCRIPTION:Offrez une seconde vie à la culture à l'approche des fêtes ! La Médiathèque de Marennes-Hiers-Brouage organise sa grande
 END:VEVENT
 BEGIN:VEVENT
+UID:a542662d22c2e781531d117370f7b65e@poster.kultureouest.fr
+DTSTAMP:20261211T163900Z
+DTSTART;TZID=Europe/Paris:20261211T173900
+DTEND;TZID=Europe/Paris:20261211T180900
+SUMMARY:📣 Post réseaux : Marché de Noël Bords 2026
+DESCRIPTION:La magie de Noël s'empare du village de Bords le temps d'une journée placée sous le signe du partage et de la gourmandis
+END:VEVENT
+BEGIN:VEVENT
 UID:0ce9746004ffda4decc246056c048691@poster.kultureouest.fr
 DTSTAMP:20261212T053000Z
 DTSTART;TZID=Europe/Paris:20261212T063000
