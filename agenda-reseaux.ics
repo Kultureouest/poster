@@ -1422,6 +1422,14 @@ SUMMARY:📣 Post réseaux : La Belle Brocante du Gabut anime le port de La Roch
 DESCRIPTION:Le port de La Rochelle se transforme en terrain de chasse pour chineurs avertis le temps d'un dimanche matin.
 END:VEVENT
 BEGIN:VEVENT
+UID:8dba01d727c25edb4021ac188ea63cc1@poster.kultureouest.fr
+DTSTAMP:20261212T104100Z
+DTSTART;TZID=Europe/Paris:20261212T114100
+DTEND;TZID=Europe/Paris:20261212T121100
+SUMMARY:📣 Post réseaux : Dîner concert Zambra à Rochefort : flamenco et musiques du monde à La Casa Loti
+DESCRIPTION:Le temps d'une soirée\, La Casa Loti vous embarque pour un voyage musical entre Espagne\, Amérique du Sud et terres tzigan
+END:VEVENT
+BEGIN:VEVENT
 UID:637955cb37080922024adea5c2e6e0ac@poster.kultureouest.fr
 DTSTAMP:20261214T045500Z
 DTSTART;TZID=Europe/Paris:20261214T055500
