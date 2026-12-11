@@ -1438,6 +1438,14 @@ SUMMARY:📣 Post réseaux : Noël à Port-des-Barques : calèche et Père Noël
 DESCRIPTION:À Port-des-Barques\, la magie de Noël s'installe dès la mi-décembre\, pour le plus grand bonheur des familles.
 END:VEVENT
 BEGIN:VEVENT
+UID:8d179bb29a4e6795101d7b9f687f13d1@poster.kultureouest.fr
+DTSTAMP:20261216T110000Z
+DTSTART;TZID=Europe/Paris:20261216T120000
+DTEND;TZID=Europe/Paris:20261216T123000
+SUMMARY:📣 Post réseaux : Marché de Noël à l'Abbaye royale de Saint-Jean-d'Angély
+DESCRIPTION:Pendant trois jours\, l'Abbaye royale de Saint-Jean-d'Angély se pare des couleurs de Noël et invite petits et grands à vi
+END:VEVENT
+BEGIN:VEVENT
 UID:4e542dd70199b4c946f1a039228f6ba8@poster.kultureouest.fr
 DTSTAMP:20261216T163000Z
 DTSTART;TZID=Europe/Paris:20261216T173000
