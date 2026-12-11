@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:24e3ad3443acdcd5f5795ee86050d815@poster.kultureouest.fr
-DTSTAMP:20260912T094500Z
-DTSTART;TZID=Europe/Paris:20260912T114500
-DTEND;TZID=Europe/Paris:20260912T121500
-SUMMARY:✅ Publié : Kermesse annuelle de la Résidence le Vigé à Soubise
-DESCRIPTION:Dimanche prochain\, Soubise se pare de couleurs et de rires pour l'événement familial de la rentrée !
-END:VEVENT
-BEGIN:VEVENT
 UID:e2b9ed52eda7bc8cc48249cbce77b90f@poster.kultureouest.fr
 DTSTAMP:20260912T160400Z
 DTSTART;TZID=Europe/Paris:20260912T180400
