@@ -1446,6 +1446,14 @@ SUMMARY:📣 Post réseaux : Soirée Pull Moche de Noël à Colette du Marché\,
 DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
 END:VEVENT
 BEGIN:VEVENT
+UID:3daf059b4c8ecc6f3a14a6a2762ca44c@poster.kultureouest.fr
+DTSTAMP:20261217T170000Z
+DTSTART;TZID=Europe/Paris:20261217T180000
+DTEND;TZID=Europe/Paris:20261217T183000
+SUMMARY:📣 Post réseaux : Fête de Noël à Tonnay-Charente : marché\, animations et spectacle au complexe municipal
+DESCRIPTION:Noël arrive à grands pas et Tonnay-Charente se met en fête pour l'occasion\, avec une journée entière pensée pour réunir 
+END:VEVENT
+BEGIN:VEVENT
 UID:46077399041ac46429161e3cf93bec5b@poster.kultureouest.fr
 DTSTAMP:20261218T052600Z
 DTSTART;TZID=Europe/Paris:20261218T062600
