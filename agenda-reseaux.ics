@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bf268c4fbac3847e075b8e612455353b@poster.kultureouest.fr
-DTSTAMP:20260913T104500Z
-DTSTART;TZID=Europe/Paris:20260913T124500
-DTEND;TZID=Europe/Paris:20260913T131500
-SUMMARY:✅ Publié : Hommage à Raymond Devos avec « M. Raymond » à Breuil-Magné
-DESCRIPTION:🎭 Et si le rire pouvait jongler avec les mots\, les notes et la malice d'un des plus grands artistes du langage français 
-END:VEVENT
-BEGIN:VEVENT
 UID:98ddb90b34b45e97b197c940da2f018e@poster.kultureouest.fr
 DTSTAMP:20260913T154500Z
 DTSTART;TZID=Europe/Paris:20260913T174500
