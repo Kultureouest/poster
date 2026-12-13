@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a115ee26793bc53182a75aadf6d32399@poster.kultureouest.fr
-DTSTAMP:20260914T154500Z
-DTSTART;TZID=Europe/Paris:20260914T174500
-DTEND;TZID=Europe/Paris:20260914T181500
-SUMMARY:✅ Publié : Comédie "OUI !" au profit du Téléthon à Saint-Palais-sur-Mer
-DESCRIPTION:Dimanche 20 septembre\, Saint-Palais-sur-Mer troque le rire contre des dons pour le Téléthon.
-END:VEVENT
-BEGIN:VEVENT
 UID:af51364982b9863d034633218ce3a086@poster.kultureouest.fr
 DTSTAMP:20260915T043800Z
 DTSTART;TZID=Europe/Paris:20260915T063800
