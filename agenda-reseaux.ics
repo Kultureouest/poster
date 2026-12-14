@@ -1358,6 +1358,14 @@ SUMMARY:✅ Publié : Dîner concert Zambra à Rochefort : flamenco et musiques 
 DESCRIPTION:Le temps d'une soirée\, La Casa Loti vous embarque pour un voyage musical entre Espagne\, Amérique du Sud et terres tzigan
 END:VEVENT
 BEGIN:VEVENT
+UID:4b07df634bfe00a84ad76cad72e6f7ca@poster.kultureouest.fr
+DTSTAMP:20261214T090000Z
+DTSTART;TZID=Europe/Paris:20261214T100000
+DTEND;TZID=Europe/Paris:20261214T103000
+SUMMARY:📣 Post réseaux : Noël à Surgères 2026 : tout le programme des fêtes
+DESCRIPTION:Surgères enfile ses habits de lumière et se transforme en cité féerique pour tout le mois de décembre.
+END:VEVENT
+BEGIN:VEVENT
 UID:301fc5bd1bbef200cadb1a205ccfaf1b@poster.kultureouest.fr
 DTSTAMP:20261215T051500Z
 DTSTART;TZID=Europe/Paris:20261215T061500
