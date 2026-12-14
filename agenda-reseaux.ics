@@ -1438,6 +1438,14 @@ SUMMARY:📣 Post réseaux : Dédicace de Pascaline Mitaranga à la Librairie de
 DESCRIPTION:À quelques jours de Noël\, la Librairie de la Corderie Royale ouvre ses portes à l'univers poétique de Pascaline Mitarang
 END:VEVENT
 BEGIN:VEVENT
+UID:c70dea8de54460e4d7cde270a94b4e69@poster.kultureouest.fr
+DTSTAMP:20270101T170000Z
+DTSTART;TZID=Europe/Paris:20270101T180000
+DTEND;TZID=Europe/Paris:20270101T183000
+SUMMARY:📣 Post réseaux : Brocante de l'Arsenal : un nouveau rendez-vous mensuel à Rochefort
+DESCRIPTION:Un nouveau rendez-vous chiné à souhait vient d'éclore sur les quais de Rochefort.
+END:VEVENT
+BEGIN:VEVENT
 UID:dcebcb699e39d3db2f312b8cc463bba0@poster.kultureouest.fr
 DTSTAMP:20270109T053000Z
 DTSTART;TZID=Europe/Paris:20270109T063000
