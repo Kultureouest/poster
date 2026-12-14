@@ -1446,6 +1446,14 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:5c37d1bbcfc45d406b313713c327c406@poster.kultureouest.fr
+DTSTAMP:20270114T110000Z
+DTSTART;TZID=Europe/Paris:20270114T120000
+DTEND;TZID=Europe/Paris:20270114T123000
+SUMMARY:📣 Post réseaux : Saintes Metal Fest II : la scène rock et metal indépendante s'invite à Saintes
+DESCRIPTION:2027 démarre en force à Saintes : le rock et le metal indépendants reprennent possession du Théâtre Geoffroy Martel pour
+END:VEVENT
+BEGIN:VEVENT
 UID:4cad2402e980194c9bf8bbc0fd95cab0@poster.kultureouest.fr
 DTSTAMP:20270114T170000Z
 DTSTART;TZID=Europe/Paris:20270114T180000
