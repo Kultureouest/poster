@@ -1374,6 +1374,14 @@ SUMMARY:📣 Post réseaux : Noël à Port-des-Barques : calèche et Père Noël
 DESCRIPTION:À Port-des-Barques\, la magie de Noël s'installe dès la mi-décembre\, pour le plus grand bonheur des familles.
 END:VEVENT
 BEGIN:VEVENT
+UID:82bca81e056ffa208f52c3397c15f2cd@poster.kultureouest.fr
+DTSTAMP:20261215T170000Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T183000
+SUMMARY:📣 Post réseaux : Soirée jeux à Rochefort : la Ludothèque de Primevère Lesson ouvre ses portes
+DESCRIPTION:À l'approche des fêtes\, la Ludothèque de Primevère Lesson invite petits et grands à une soirée jeux conviviale à Rochefo
+END:VEVENT
+BEGIN:VEVENT
 UID:2da5345d6c7ecedb5fe689b33f8e8e8f@poster.kultureouest.fr
 DTSTAMP:20261216T050000Z
 DTSTART;TZID=Europe/Paris:20261216T060000
