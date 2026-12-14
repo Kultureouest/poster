@@ -1429,4 +1429,12 @@ DTEND;TZID=Europe/Paris:20270109T180000
 SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
+BEGIN:VEVENT
+UID:4cad2402e980194c9bf8bbc0fd95cab0@poster.kultureouest.fr
+DTSTAMP:20270114T170000Z
+DTSTART;TZID=Europe/Paris:20270114T180000
+DTEND;TZID=Europe/Paris:20270114T183000
+SUMMARY:📣 Post réseaux : The Festivol : la comédie de Lid'On s'éveille à Cozes
+DESCRIPTION:L'année 2027 démarre sous le signe du rire à Cozes\, avec l'arrivée de la troupe Lid'On s'éveille au Logis de Sorlut !
+END:VEVENT
 END:VCALENDAR
