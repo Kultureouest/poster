@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Berlin Berlin - Saison théâtrale filmée à La Gr
 DESCRIPTION:Le rire s'invite au cœur du village pour une après-midi placée sous le signe du théâtre et de la bonne humeur.
 END:VEVENT
 BEGIN:VEVENT
+UID:9b2dbac287fd61f1b05146fa1659d5a7@poster.kultureouest.fr
+DTSTAMP:20261218T110000Z
+DTSTART;TZID=Europe/Paris:20261218T120000
+DTEND;TZID=Europe/Paris:20261218T123000
+SUMMARY:📣 Post réseaux : Concert de Noël à Beurlay
+DESCRIPTION:À quelques jours de Noël\, l'église de Beurlay s'apprête à vibrer au son d'un concert pensé comme une parenthèse suspendu
+END:VEVENT
+BEGIN:VEVENT
 UID:1a38ea714e0a5aac1cd0e2d44b1f8136@poster.kultureouest.fr
 DTSTAMP:20261218T170000Z
 DTSTART;TZID=Europe/Paris:20261218T180000
