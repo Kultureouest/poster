@@ -1390,6 +1390,14 @@ SUMMARY:📣 Post réseaux : Soirée Pull Moche de Noël à Colette du Marché\,
 DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
 END:VEVENT
 BEGIN:VEVENT
+UID:307412241014eaa265cf2f4846c947bd@poster.kultureouest.fr
+DTSTAMP:20261217T110000Z
+DTSTART;TZID=Europe/Paris:20261217T120000
+DTEND;TZID=Europe/Paris:20261217T123000
+SUMMARY:📣 Post réseaux : Scène Ouverte - Musiciens Amateurs : Two Guys
+DESCRIPTION:🎙️ Et si la scène de La Graine d'Orge appartenait aux musiciens amateurs du coin ?
+END:VEVENT
+BEGIN:VEVENT
 UID:3daf059b4c8ecc6f3a14a6a2762ca44c@poster.kultureouest.fr
 DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20261217T180000
