@@ -1366,14 +1366,6 @@ SUMMARY:✅ Publié : Dîner concert Zambra à Rochefort : flamenco et musiques 
 DESCRIPTION:Le temps d'une soirée\, La Casa Loti vous embarque pour un voyage musical entre Espagne\, Amérique du Sud et terres tzigan
 END:VEVENT
 BEGIN:VEVENT
-UID:637955cb37080922024adea5c2e6e0ac@poster.kultureouest.fr
-DTSTAMP:20261214T045500Z
-DTSTART;TZID=Europe/Paris:20261214T055500
-DTEND;TZID=Europe/Paris:20261214T062500
-SUMMARY:📣 Post réseaux : Festivités de Noël à La Tremblade 2026 : marché\, animations et Féérie de Noël au port
-DESCRIPTION:Le port de La Tremblade enfile ses habits de lumière et de fête pour deux semaines de magie hivernale au bord de la Seud
-END:VEVENT
-BEGIN:VEVENT
 UID:301fc5bd1bbef200cadb1a205ccfaf1b@poster.kultureouest.fr
 DTSTAMP:20261215T051500Z
 DTSTART;TZID=Europe/Paris:20261215T061500
