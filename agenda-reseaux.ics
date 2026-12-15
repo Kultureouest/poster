@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:501e452c825a115c05c9942cd09b59f7@poster.kultureouest.fr
-DTSTAMP:20260916T103200Z
-DTSTART;TZID=Europe/Paris:20260916T123200
-DTEND;TZID=Europe/Paris:20260916T130200
-SUMMARY:✅ Publié : Journées européennes du patrimoine 2026 à Rochefort Océan et en Charente-Maritime
-DESCRIPTION:🏛️✨ Un week-end entier pour pousser les portes qui restent habituellement closes : les Journées européennes du patrimoin
-END:VEVENT
-BEGIN:VEVENT
 UID:a60d119f5768c5ca9938992da3c41404@poster.kultureouest.fr
 DTSTAMP:20260916T160800Z
 DTSTART;TZID=Europe/Paris:20260916T180800
