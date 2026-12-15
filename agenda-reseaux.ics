@@ -1358,14 +1358,6 @@ SUMMARY:✅ Publié : Octopulse en concert au Bathyscaphe
 DESCRIPTION:Huit bras\, beaucoup de bruit et aucune envie de rester sage : le Bathyscaphe passe en mode haute tension ce jeudi soir.
 END:VEVENT
 BEGIN:VEVENT
-UID:909f95adb82922c99d0a9cb924dfd853@poster.kultureouest.fr
-DTSTAMP:20261215T110000Z
-DTSTART;TZID=Europe/Paris:20261215T120000
-DTEND;TZID=Europe/Paris:20261215T123000
-SUMMARY:📣 Post réseaux : Exposition Seba Lallemand - Bulles d'encre entre terre et mer à Ars-en-Ré
-DESCRIPTION:Après les ateliers d'éveil artistique\, place à l'exposition !
-END:VEVENT
-BEGIN:VEVENT
 UID:82bca81e056ffa208f52c3397c15f2cd@poster.kultureouest.fr
 DTSTAMP:20261215T170000Z
 DTSTART;TZID=Europe/Paris:20261215T180000
