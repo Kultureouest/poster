@@ -1350,6 +1350,14 @@ SUMMARY:✅ Publié : Noël à Port-des-Barques : calèche et Père Noël attend
 DESCRIPTION:À Port-des-Barques\, la magie de Noël s'installe dès la mi-décembre\, pour le plus grand bonheur des familles.
 END:VEVENT
 BEGIN:VEVENT
+UID:d681442fdc486111c667bcf98a0f4864@poster.kultureouest.fr
+DTSTAMP:20261215T092800Z
+DTSTART;TZID=Europe/Paris:20261215T102800
+DTEND;TZID=Europe/Paris:20261215T105800
+SUMMARY:📣 Post réseaux : Octopulse en concert au Bathyscaphe
+DESCRIPTION:Huit bras\, beaucoup de bruit et aucune envie de rester sage : le Bathyscaphe passe en mode haute tension ce jeudi soir.
+END:VEVENT
+BEGIN:VEVENT
 UID:909f95adb82922c99d0a9cb924dfd853@poster.kultureouest.fr
 DTSTAMP:20261215T110000Z
 DTSTART;TZID=Europe/Paris:20261215T120000
