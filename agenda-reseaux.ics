@@ -1354,16 +1354,8 @@ UID:d681442fdc486111c667bcf98a0f4864@poster.kultureouest.fr
 DTSTAMP:20261215T092800Z
 DTSTART;TZID=Europe/Paris:20261215T102800
 DTEND;TZID=Europe/Paris:20261215T105800
-SUMMARY:📣 Post réseaux : Octopulse en concert au Bathyscaphe
+SUMMARY:✅ Publié : Octopulse en concert au Bathyscaphe
 DESCRIPTION:Huit bras\, beaucoup de bruit et aucune envie de rester sage : le Bathyscaphe passe en mode haute tension ce jeudi soir.
-END:VEVENT
-BEGIN:VEVENT
-UID:2abc84641a6168d719e698ba38b081d7@poster.kultureouest.fr
-DTSTAMP:20261215T092800Z
-DTSTART;TZID=Europe/Paris:20261215T102800
-DTEND;TZID=Europe/Paris:20261215T105800
-SUMMARY:📣 Post réseaux : Super Loto de l'AS Cabariot : une soirée festive avant Noël
-DESCRIPTION:À quelques jours de Noël\, l'AS Cabariot convie petits et grands à tenter leur chance lors d'un super loto haut en couleu
 END:VEVENT
 BEGIN:VEVENT
 UID:909f95adb82922c99d0a9cb924dfd853@poster.kultureouest.fr
