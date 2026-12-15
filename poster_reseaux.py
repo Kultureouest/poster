@@ -3,7 +3,8 @@
 poster_reseaux.py — Publication réseaux Kulture Ouest (Instagram + Facebook + Bluesky)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Instagram + Facebook : logique inchangée (Graph API v21.0, conteneur IG, retry 5x/30 s).
+Instagram + Facebook : Graph API v21.0, conteneur IG, retry 5x/30 s (création du
+conteneur IG comprise depuis le 15/12/2026).
 Bluesky : ajouté en « best effort » — posté après IG/FB, son échec est loggé mais
 NE renvoie PAS le job en failed/ (voir run_file.py) → jamais de double post IG/FB.
 
@@ -44,7 +45,25 @@ BSKY_BLOB_MAX      = 976_000                 # ~976 Ko : taille max d'un blob im
 BSKY_LINK_LABEL    = "kultureouest.fr"       # libellé cliquable affiché pour le lien article
 
 
-# ─── Publication Instagram (inchangée) ────────────────────────────────────────
+# ─── Publication Instagram ────────────────────────────────────────────────────
+
+IG_CONTENEUR_ESSAIS  = 5     # essais de création du conteneur
+IG_CONTENEUR_ATTENTE = 30    # secondes entre deux essais (2 min d'attente au plus)
+
+# 2207052 : « The media could not be fetched » — 2207003 : « It takes too long to download »
+IG_SOUS_CODES_PASSAGERS = {2207052, 2207003}
+
+
+def _ig_erreur_passagere(r):
+    """Vrai si un nouvel essai a un sens : panne Meta (5xx) ou image non récupérée.
+    Un token expiré ou une légende refusée n'est pas réessayé."""
+    if r.status_code >= 500:
+        return True
+    try:
+        return r.json().get("error", {}).get("error_subcode") in IG_SOUS_CODES_PASSAGERS
+    except Exception:
+        return False
+
 
 def publier_instagram(image_url, legende):
     print("\n┌─ INSTAGRAM ─────────────────────────────────────────────")
@@ -63,14 +82,23 @@ def publier_instagram(image_url, legende):
         return None
 
     # Temps 1 — création du conteneur média
-    r = requests.post(
-        f"{IG_API_URL}/{ig_business_id}/media",
-        data={"image_url": image_url, "caption": legende, "access_token": ig_token},
-    )
-    if r.status_code not in (200, 201):
-        print(f"│  ❌ Conteneur non créé : {r.status_code} — {r.text[:300]}")
-        print("└─────────────────────────────────────────────────────────")
-        return None
+    # Réessai si Meta est en panne ou n'arrive pas à récupérer l'image (incidents
+    # des 11, 14 et 15/12/2026, alors que les images étaient bien en ligne).
+    # Sans risque de doublon : créer un conteneur ne publie rien, seul le
+    # « Temps 2 » (media_publish) rend le post visible.
+    for attempt in range(1, IG_CONTENEUR_ESSAIS + 1):
+        r = requests.post(
+            f"{IG_API_URL}/{ig_business_id}/media",
+            data={"image_url": image_url, "caption": legende, "access_token": ig_token},
+        )
+        if r.status_code in (200, 201):
+            break
+        if attempt == IG_CONTENEUR_ESSAIS or not _ig_erreur_passagere(r):
+            print(f"│  ❌ Conteneur non créé (essai {attempt}/{IG_CONTENEUR_ESSAIS}) : {r.status_code} — {r.text[:300]}")
+            print("└─────────────────────────────────────────────────────────")
+            return None
+        print(f"│  ⏳ Conteneur refusé, essai {attempt}/{IG_CONTENEUR_ESSAIS} ({r.status_code} — {r.text[:120]}) — nouvel essai dans {IG_CONTENEUR_ATTENTE} s…")
+        time.sleep(IG_CONTENEUR_ATTENTE)
 
     creation_id = r.json()["id"]
     print(f"│  ✅ Conteneur créé — ID {creation_id}")
