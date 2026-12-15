@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Dédicace de Pascaline Mitaranga à la Librairie de
 DESCRIPTION:À quelques jours de Noël\, la Librairie de la Corderie Royale ouvre ses portes à l'univers poétique de Pascaline Mitarang
 END:VEVENT
 BEGIN:VEVENT
+UID:0f3e36dfcb4a873feeb7a484317df823@poster.kultureouest.fr
+DTSTAMP:20261219T050000Z
+DTSTART;TZID=Europe/Paris:20261219T060000
+DTEND;TZID=Europe/Paris:20261219T063000
+SUMMARY:📣 Post réseaux : Santa Club : la grande soirée électro-punk-techno de La Sirène avant Noël
+DESCRIPTION:La Sirène clôt son trimestre en beauté avec Santa Club\, une nuit électro-punk-techno juste avant Noël.
+END:VEVENT
+BEGIN:VEVENT
 UID:c70dea8de54460e4d7cde270a94b4e69@poster.kultureouest.fr
 DTSTAMP:20270101T170000Z
 DTSTART;TZID=Europe/Paris:20270101T180000
