@@ -1342,6 +1342,30 @@ SUMMARY:✅ Publié : Octopulse en concert au Bathyscaphe
 DESCRIPTION:Huit bras\, beaucoup de bruit et aucune envie de rester sage : le Bathyscaphe passe en mode haute tension ce jeudi soir.
 END:VEVENT
 BEGIN:VEVENT
+UID:2abc84641a6168d719e698ba38b081d7@poster.kultureouest.fr
+DTSTAMP:20261215T092800Z
+DTSTART;TZID=Europe/Paris:20261215T102800
+DTEND;TZID=Europe/Paris:20261215T105800
+SUMMARY:✅ Publié : Super Loto de l'AS Cabariot : une soirée festive avant Noël
+DESCRIPTION:À quelques jours de Noël\, l'AS Cabariot convie petits et grands à tenter leur chance lors d'un super loto haut en couleu
+END:VEVENT
+BEGIN:VEVENT
+UID:909f95adb82922c99d0a9cb924dfd853@poster.kultureouest.fr
+DTSTAMP:20261215T110000Z
+DTSTART;TZID=Europe/Paris:20261215T120000
+DTEND;TZID=Europe/Paris:20261215T123000
+SUMMARY:✅ Publié : Exposition Seba Lallemand - Bulles d'encre entre terre et mer à Ars-en-Ré
+DESCRIPTION:Après les ateliers d'éveil artistique\, place à l'exposition !
+END:VEVENT
+BEGIN:VEVENT
+UID:82bca81e056ffa208f52c3397c15f2cd@poster.kultureouest.fr
+DTSTAMP:20261215T170000Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T183000
+SUMMARY:✅ Publié : Soirée jeux à Rochefort : la Ludothèque de Primevère Lesson ouvre ses portes
+DESCRIPTION:À l'approche des fêtes\, la Ludothèque de Primevère Lesson invite petits et grands à une soirée jeux conviviale à Rochefo
+END:VEVENT
+BEGIN:VEVENT
 UID:579d3628489b7d5c7cf60d4678039c1c@poster.kultureouest.fr
 DTSTAMP:20261215T230000Z
 DTSTART;TZID=Europe/Paris:20261216T000000
