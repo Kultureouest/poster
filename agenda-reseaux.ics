@@ -1366,6 +1366,14 @@ SUMMARY:📣 Post réseaux : Soirée jeux à Rochefort : la Ludothèque de Prime
 DESCRIPTION:À l'approche des fêtes\, la Ludothèque de Primevère Lesson invite petits et grands à une soirée jeux conviviale à Rochefo
 END:VEVENT
 BEGIN:VEVENT
+UID:579d3628489b7d5c7cf60d4678039c1c@poster.kultureouest.fr
+DTSTAMP:20261215T230000Z
+DTSTART;TZID=Europe/Paris:20261216T000000
+DTEND;TZID=Europe/Paris:20261216T003000
+SUMMARY:📣 Post réseaux : Baignade des banquisards à Châtelaillon-Plage : un bain d'hiver solidaire
+DESCRIPTION:Qui osera plonger dans une eau à 15°C en plein hiver\, pour une bonne cause et dans la bonne humeur ?
+END:VEVENT
+BEGIN:VEVENT
 UID:2da5345d6c7ecedb5fe689b33f8e8e8f@poster.kultureouest.fr
 DTSTAMP:20261216T050000Z
 DTSTART;TZID=Europe/Paris:20261216T060000
