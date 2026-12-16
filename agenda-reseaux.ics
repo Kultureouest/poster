@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Santa Club : la grande soirée électro-punk-techno
 DESCRIPTION:La Sirène clôt son trimestre en beauté avec Santa Club\, une nuit électro-punk-techno juste avant Noël.
 END:VEVENT
 BEGIN:VEVENT
+UID:cd28639e59e58504dce14635dc1ec60f@poster.kultureouest.fr
+DTSTAMP:20261220T170000Z
+DTSTART;TZID=Europe/Paris:20261220T180000
+DTEND;TZID=Europe/Paris:20261220T183000
+SUMMARY:📣 Post réseaux : Christmas Jazz Crooners : un Noël en swing au Bar du Palais de Royan
+DESCRIPTION:À quelques jours de Noël\, le Bar du Palais s'habille de notes feutrées et de velours musical pour accueillir un duo jazz
+END:VEVENT
+BEGIN:VEVENT
 UID:d84c45f596fbdb50be727ec7b666d262@poster.kultureouest.fr
 DTSTAMP:20261221T170000Z
 DTSTART;TZID=Europe/Paris:20261221T180000
