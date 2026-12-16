@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11a390c5f97336bc1003e57950b0c22c@poster.kultureouest.fr
-DTSTAMP:20260917T104500Z
-DTSTART;TZID=Europe/Paris:20260917T124500
-DTEND;TZID=Europe/Paris:20260917T131500
-SUMMARY:✅ Publié : Écopôle en fête à Dolus-d'Oléron pour les 30 ans de la CDC
-DESCRIPTION:Pour ses 30 ans\, la Communauté de communes de l'île d'Oléron transforme l'Écopôle en un grand terrain de jeu écologique 
-END:VEVENT
-BEGIN:VEVENT
 UID:2c4dce7701546cd674fdb51570709207@poster.kultureouest.fr
 DTSTAMP:20260917T154500Z
 DTSTART;TZID=Europe/Paris:20260917T174500
