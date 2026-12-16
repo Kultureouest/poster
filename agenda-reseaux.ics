@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Santa Club : la grande soirée électro-punk-techno
 DESCRIPTION:La Sirène clôt son trimestre en beauté avec Santa Club\, une nuit électro-punk-techno juste avant Noël.
 END:VEVENT
 BEGIN:VEVENT
+UID:b3fab34f9964debb944524c136b8de00@poster.kultureouest.fr
+DTSTAMP:20261219T170000Z
+DTSTART;TZID=Europe/Paris:20261219T180000
+DTEND;TZID=Europe/Paris:20261219T183000
+SUMMARY:📣 Post réseaux : Le Père Noël est un Dubber #8 : une soirée caritative dub à Saintes
+DESCRIPTION:Le Père Noël troque ses grelots contre des basses profondes : samedi 19 décembre\, la soirée caritative « Le Père Noël es
+END:VEVENT
+BEGIN:VEVENT
 UID:67e63ca1ef4de874b57db2b46da05b3b@poster.kultureouest.fr
 DTSTAMP:20261220T110000Z
 DTSTART;TZID=Europe/Paris:20261220T120000
