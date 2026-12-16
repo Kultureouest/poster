@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Santa Club : la grande soirée électro-punk-techno
 DESCRIPTION:La Sirène clôt son trimestre en beauté avec Santa Club\, une nuit électro-punk-techno juste avant Noël.
 END:VEVENT
 BEGIN:VEVENT
+UID:67e63ca1ef4de874b57db2b46da05b3b@poster.kultureouest.fr
+DTSTAMP:20261220T110000Z
+DTSTART;TZID=Europe/Paris:20261220T120000
+DTEND;TZID=Europe/Paris:20261220T123000
+SUMMARY:📣 Post réseaux : Concert de Noël à Saint-Georges-d'Oléron
+DESCRIPTION:À quelques jours de Noël\, Saint-Georges-d'Oléron s'offre une parenthèse musicale pour entrer dans la magie des fêtes.
+END:VEVENT
+BEGIN:VEVENT
 UID:cd28639e59e58504dce14635dc1ec60f@poster.kultureouest.fr
 DTSTAMP:20261220T170000Z
 DTSTART;TZID=Europe/Paris:20261220T180000
