@@ -1430,6 +1430,14 @@ SUMMARY:📣 Post réseaux : Santa Club : la grande soirée électro-punk-techno
 DESCRIPTION:La Sirène clôt son trimestre en beauté avec Santa Club\, une nuit électro-punk-techno juste avant Noël.
 END:VEVENT
 BEGIN:VEVENT
+UID:82f96031c036f6633a9115ece0e7eda3@poster.kultureouest.fr
+DTSTAMP:20261219T110000Z
+DTSTART;TZID=Europe/Paris:20261219T120000
+DTEND;TZID=Europe/Paris:20261219T123000
+SUMMARY:📣 Post réseaux : ZICOS 360° — Soirée concerts rock à Saujon
+DESCRIPTION:Samedi soir\, La Salicorne se transforme en arène sonore pour la toute première édition du Zicos 360°\, où quatre groupes 
+END:VEVENT
+BEGIN:VEVENT
 UID:b3fab34f9964debb944524c136b8de00@poster.kultureouest.fr
 DTSTAMP:20261219T170000Z
 DTSTART;TZID=Europe/Paris:20261219T180000
