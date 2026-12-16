@@ -1366,6 +1366,14 @@ SUMMARY:✅ Publié : Soirée Pull Moche de Noël à Colette du Marché\, La Roc
 DESCRIPTION:Et si on oubliait l'élégance pour une soirée kitsch assumée ?
 END:VEVENT
 BEGIN:VEVENT
+UID:a7aac404fa60d45ebbb488188a829acb@poster.kultureouest.fr
+DTSTAMP:20261216T190000Z
+DTSTART;TZID=Europe/Paris:20261216T200000
+DTEND;TZID=Europe/Paris:20261216T203000
+SUMMARY:📣 Post réseaux : Le Dernier Rappel : la dernière nuit du Top Club à Dompierre-sur-Charente
+DESCRIPTION:Après 47 ans de musique\, de rencontres et de souvenirs\, le Top Club de Dompierre-sur-Charente s'apprête à vivre sa toute
+END:VEVENT
+BEGIN:VEVENT
 UID:ed8b826b67caa1864d650ea8ed3ad9bb@poster.kultureouest.fr
 DTSTAMP:20261217T050000Z
 DTSTART;TZID=Europe/Paris:20261217T060000
