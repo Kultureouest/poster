@@ -1582,6 +1582,14 @@ SUMMARY:📣 Post réseaux : The Festivol : la comédie de Lid'On s'éveille à 
 DESCRIPTION:L'année 2027 démarre sous le signe du rire à Cozes\, avec l'arrivée de la troupe Lid'On s'éveille au Logis de Sorlut !
 END:VEVENT
 BEGIN:VEVENT
+UID:46ea4f1378e12292065484bf0c361b01@poster.kultureouest.fr
+DTSTAMP:20270115T170000Z
+DTSTART;TZID=Europe/Paris:20270115T180000
+DTEND;TZID=Europe/Paris:20270115T183000
+SUMMARY:📣 Post réseaux : Nouvel An Fanfare 2027 à Rochefort : Vents Marine et l'harmonie de Saint-Georges-de-Didonne en concert
+DESCRIPTION:Le dimanche 17 janvier\, Rochefort démarre l'année en fanfare avec un double concert au Palais des Congrès.
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 DTSTART;TZID=Europe/Paris:20270219T180000
