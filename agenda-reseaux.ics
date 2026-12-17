@@ -1390,6 +1390,14 @@ SUMMARY:📣 Post réseaux : Marché de Noël à l'Atelier Bletterie : dix créa
 DESCRIPTION:Ça sent le sapin ! À quelques jours de Noël\, l'Atelier Bletterie troque son décor habituel pour une boutique éphémère.
 END:VEVENT
 BEGIN:VEVENT
+UID:2a05f0bb22cd8d51d2eac6673316d513@poster.kultureouest.fr
+DTSTAMP:20261217T130000Z
+DTSTART;TZID=Europe/Paris:20261217T140000
+DTEND;TZID=Europe/Paris:20261217T143000
+SUMMARY:📣 Post réseaux : Maraude AIDES Oléron 2026
+DESCRIPTION:Ce jeudi\, les bénévoles de AIDES posent leurs valises sur le parking du Lidl d'Oléron pour une maraude de prévention et 
+END:VEVENT
+BEGIN:VEVENT
 UID:3daf059b4c8ecc6f3a14a6a2762ca44c@poster.kultureouest.fr
 DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20261217T180000
