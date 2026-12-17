@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Atelier matelotage — Sapin de Noël à la Corderi
 DESCRIPTION:À quelques jours de Noël\, la Corderie Royale invite petits et grands à nouer leur propre sapin de fêtes\, entre tradition
 END:VEVENT
 BEGIN:VEVENT
+UID:f6f797729ff4199ebfa2542cf404d5eb@poster.kultureouest.fr
+DTSTAMP:20261221T110000Z
+DTSTART;TZID=Europe/Paris:20261221T120000
+DTEND;TZID=Europe/Paris:20261221T123000
+SUMMARY:📣 Post réseaux : Concours de pain d'épices maison à La Couarde-sur-Mer
+DESCRIPTION:Qui façonnera le plus beau et le plus savoureux pain d'épices maison de l'île de Ré cette année ?
+END:VEVENT
+BEGIN:VEVENT
 UID:d84c45f596fbdb50be727ec7b666d262@poster.kultureouest.fr
 DTSTAMP:20261221T170000Z
 DTSTART;TZID=Europe/Paris:20261221T180000
