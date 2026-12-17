@@ -1398,6 +1398,14 @@ SUMMARY:📣 Post réseaux : Noël à Surgères : feu d'artifice et marché de c
 DESCRIPTION:Dimanche 20 décembre\, Surgères enfile ses habits de lumière pour une après-midi et une soirée entièrement festives\, jusq
 END:VEVENT
 BEGIN:VEVENT
+UID:afc559d062241c32b741a4bbe82701e3@poster.kultureouest.fr
+DTSTAMP:20261217T140000Z
+DTSTART;TZID=Europe/Paris:20261217T150000
+DTEND;TZID=Europe/Paris:20261217T153000
+SUMMARY:📣 Post réseaux : Opération Épuise ton déchet : un ramassage déchets à La Rochelle
+DESCRIPTION:Samedi matin\, direction le port de La Rochelle pour une opération commando contre les déchets qui menacent le littoral.
+END:VEVENT
+BEGIN:VEVENT
 UID:cc69bdd6c2a5bd38f6aca74733daaa1a@poster.kultureouest.fr
 DTSTAMP:20261217T140000Z
 DTSTART;TZID=Europe/Paris:20261217T150000
