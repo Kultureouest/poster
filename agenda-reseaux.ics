@@ -1526,6 +1526,14 @@ SUMMARY:📣 Post réseaux : HO HO HO ! La magie de Noël s'invite à L'Équilib
 DESCRIPTION:Le Père Noël a posé ses valises à Royan\, et la magie opère déjà à L'Équilibre !
 END:VEVENT
 BEGIN:VEVENT
+UID:43e51a00b91795fa48f2a932b40239cb@poster.kultureouest.fr
+DTSTAMP:20261222T112300Z
+DTSTART;TZID=Europe/Paris:20261222T122300
+DTEND;TZID=Europe/Paris:20261222T125300
+SUMMARY:📣 Post réseaux : La Nature s'expose à l'Espace Nature de Rochefort
+DESCRIPTION:La nature s'invite en plein cœur de Rochefort\, place Colbert\, pour une exposition qui se savoure au rythme des promenade
+END:VEVENT
+BEGIN:VEVENT
 UID:262218f8d616cc705831862f2489bcb2@poster.kultureouest.fr
 DTSTAMP:20261226T170000Z
 DTSTART;TZID=Europe/Paris:20261226T180000
