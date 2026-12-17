@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3e04565cb984c5ec41cced4a5ce99038@poster.kultureouest.fr
-DTSTAMP:20260918T094500Z
-DTSTART;TZID=Europe/Paris:20260918T114500
-DTEND;TZID=Europe/Paris:20260918T121500
-SUMMARY:✅ Publié : Feu d'artifice de Soubise
-DESCRIPTION:Un ciel qui s'embrase au-dessus de l'eau\, le samedi soir venu illuminer Soubise : voilà le rendez-vous que la ville donn
-END:VEVENT
-BEGIN:VEVENT
 UID:7d30449202bb0d56feff29da31241a4b@poster.kultureouest.fr
 DTSTAMP:20260918T155800Z
 DTSTART;TZID=Europe/Paris:20260918T175800
