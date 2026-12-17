@@ -1382,6 +1382,14 @@ SUMMARY:📣 Post réseaux : Scène Ouverte - Musiciens Amateurs : Two Guys
 DESCRIPTION:🎙️ Et si la scène de La Graine d'Orge appartenait aux musiciens amateurs du coin ?
 END:VEVENT
 BEGIN:VEVENT
+UID:921021ac403e459a9d0032911e587640@poster.kultureouest.fr
+DTSTAMP:20261217T120000Z
+DTSTART;TZID=Europe/Paris:20261217T130000
+DTEND;TZID=Europe/Paris:20261217T133000
+SUMMARY:📣 Post réseaux : Marché de Noël à l'Atelier Bletterie : dix créateurs à La Rochelle
+DESCRIPTION:Ça sent le sapin ! À quelques jours de Noël\, l'Atelier Bletterie troque son décor habituel pour une boutique éphémère.
+END:VEVENT
+BEGIN:VEVENT
 UID:3daf059b4c8ecc6f3a14a6a2762ca44c@poster.kultureouest.fr
 DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20261217T180000
