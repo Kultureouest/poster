@@ -1494,6 +1494,14 @@ SUMMARY:📣 Post réseaux : Le Mini-Concert de Noël
 DESCRIPTION:À deux jours de Noël\, les tout-petits de La Rochelle ont rendez-vous avec la musique.
 END:VEVENT
 BEGIN:VEVENT
+UID:1ba6eefed0e5896cba3d936bdc50f4e7@poster.kultureouest.fr
+DTSTAMP:20261222T050000Z
+DTSTART;TZID=Europe/Paris:20261222T060000
+DTEND;TZID=Europe/Paris:20261222T063000
+SUMMARY:📣 Post réseaux : HO HO HO ! La magie de Noël s'invite à L'Équilibre !
+DESCRIPTION:Le Père Noël a posé ses valises à Royan\, et la magie opère déjà à L'Équilibre !
+END:VEVENT
+BEGIN:VEVENT
 UID:262218f8d616cc705831862f2489bcb2@poster.kultureouest.fr
 DTSTAMP:20261226T170000Z
 DTSTART;TZID=Europe/Paris:20261226T180000
