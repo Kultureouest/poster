@@ -1550,6 +1550,14 @@ SUMMARY:📣 Post réseaux : Brocante de l'Arsenal : un nouveau rendez-vous mens
 DESCRIPTION:Un nouveau rendez-vous chiné à souhait vient d'éclore sur les quais de Rochefort.
 END:VEVENT
 BEGIN:VEVENT
+UID:fcaacfd2648b3e567735e14fb85a07f3@poster.kultureouest.fr
+DTSTAMP:20270106T170000Z
+DTSTART;TZID=Europe/Paris:20270106T180000
+DTEND;TZID=Europe/Paris:20270106T183000
+SUMMARY:📣 Post réseaux : Soirée disco funk à Rochefort : Gilou Modjet Machine et DJ Harry Cover au Clos Lapérouse
+DESCRIPTION:Rochefort démarre 2027 en paillettes et en sueur : le Clos Lapérouse ouvre son port de plaisance à une soirée qui ne res
+END:VEVENT
+BEGIN:VEVENT
 UID:dcebcb699e39d3db2f312b8cc463bba0@poster.kultureouest.fr
 DTSTAMP:20270109T053000Z
 DTSTART;TZID=Europe/Paris:20270109T063000
