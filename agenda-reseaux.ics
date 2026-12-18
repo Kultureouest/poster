@@ -1590,6 +1590,14 @@ SUMMARY:📣 Post réseaux : Oum Pa Pa ! Opus 2 : D'Cybèles enflamme la salle J
 DESCRIPTION:Le rire et la musique s'invitent à la salle Jean Gabin pour un deuxième tour de piste survitaminé.
 END:VEVENT
 BEGIN:VEVENT
+UID:5b01d43163b39b4fc2b9d7c3edcfb45c@poster.kultureouest.fr
+DTSTAMP:20270114T050000Z
+DTSTART;TZID=Europe/Paris:20270114T060000
+DTEND;TZID=Europe/Paris:20270114T063000
+SUMMARY:📣 Post réseaux : Exposition de photographies d'Agnès Propeck à Rochefort
+DESCRIPTION:Du 16 janvier au 27 mars\, la médiathèque Érik Orsenna invite à plonger dans l'univers singulier d'Agnès Propeck\, photogr
+END:VEVENT
+BEGIN:VEVENT
 UID:5c37d1bbcfc45d406b313713c327c406@poster.kultureouest.fr
 DTSTAMP:20270114T110000Z
 DTSTART;TZID=Europe/Paris:20270114T120000
