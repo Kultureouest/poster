@@ -1558,6 +1558,14 @@ SUMMARY:📣 Post réseaux : Soirée disco funk à Rochefort : Gilou Modjet Mach
 DESCRIPTION:Rochefort démarre 2027 en paillettes et en sueur : le Clos Lapérouse ouvre son port de plaisance à une soirée qui ne res
 END:VEVENT
 BEGIN:VEVENT
+UID:0136ce0a3b41b6bd219d6b09ce403eea@poster.kultureouest.fr
+DTSTAMP:20270108T170000Z
+DTSTART;TZID=Europe/Paris:20270108T180000
+DTEND;TZID=Europe/Paris:20270108T183000
+SUMMARY:📣 Post réseaux : Passion latine - Emmanuel Rossfelder et Victor Villena
+DESCRIPTION:Pour ouvrir l'année en douceur\, les Dimanches Classiques de Royan Atlantique invitent un duo guitare et bandonéon qui fa
+END:VEVENT
+BEGIN:VEVENT
 UID:dcebcb699e39d3db2f312b8cc463bba0@poster.kultureouest.fr
 DTSTAMP:20270109T053000Z
 DTSTART;TZID=Europe/Paris:20270109T063000
