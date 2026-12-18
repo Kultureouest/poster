@@ -1534,6 +1534,14 @@ SUMMARY:📣 Post réseaux : Noël Punkrock des Tornados : Kiss Cam et Over The 
 DESCRIPTION:Pour clore l'année en mode pogo plutôt que bûche\, les Tornados remettent ça avec un Noël 100% punkrock à Raisin & Bulles
 END:VEVENT
 BEGIN:VEVENT
+UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
+DTSTAMP:20261231T170000Z
+DTSTART;TZID=Europe/Paris:20261231T180000
+DTEND;TZID=Europe/Paris:20261231T183000
+SUMMARY:📣 Post réseaux : Concert du Nouvel An à Bourcefranc-le-Chapus : harpe\, violon et flûte pour ouvrir 2027
+DESCRIPTION:Pour ouvrir l'année en musique\, le festival Entre Vents et Marais convie le public à un concert du Nouvel An tout en lég
+END:VEVENT
+BEGIN:VEVENT
 UID:c70dea8de54460e4d7cde270a94b4e69@poster.kultureouest.fr
 DTSTAMP:20270101T170000Z
 DTSTART;TZID=Europe/Paris:20270101T180000
