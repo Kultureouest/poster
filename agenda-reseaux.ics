@@ -1422,6 +1422,14 @@ SUMMARY:📣 Post réseaux : Berlin Berlin - Saison théâtrale filmée à La Gr
 DESCRIPTION:Le rire s'invite au cœur du village pour une après-midi placée sous le signe du théâtre et de la bonne humeur.
 END:VEVENT
 BEGIN:VEVENT
+UID:978821caa46db4d36ad459e0cc395c50@poster.kultureouest.fr
+DTSTAMP:20261218T060000Z
+DTSTART;TZID=Europe/Paris:20261218T070000
+DTEND;TZID=Europe/Paris:20261218T073000
+SUMMARY:📣 Post réseaux : Press Start : le Palace de Surgères se met au rétrogaming pour ses 100 ans
+DESCRIPTION:Et si on remontait le temps à coups de joystick ?
+END:VEVENT
+BEGIN:VEVENT
 UID:9b2dbac287fd61f1b05146fa1659d5a7@poster.kultureouest.fr
 DTSTAMP:20261218T110000Z
 DTSTART;TZID=Europe/Paris:20261218T120000
