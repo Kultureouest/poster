@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:08df9dcdb240962fea67c5e4aaebe6ae@poster.kultureouest.fr
-DTSTAMP:20260919T102600Z
-DTSTART;TZID=Europe/Paris:20260919T122600
-DTEND;TZID=Europe/Paris:20260919T125600
-SUMMARY:✅ Publié : Journées Européennes du Patrimoine à Soubise 2026
-DESCRIPTION:🏰 Et si dimanche prochain\, vous partiez remonter le temps entre estuaire et clocher à Soubise ?
-END:VEVENT
-BEGIN:VEVENT
 UID:be038e59095cf20b3097c262f6d48714@poster.kultureouest.fr
 DTSTAMP:20260922T102900Z
 DTSTART;TZID=Europe/Paris:20260922T122900
