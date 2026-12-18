@@ -1622,6 +1622,14 @@ SUMMARY:📣 Post réseaux : Nouvel An Fanfare 2027 à Rochefort : Vents Marine 
 DESCRIPTION:Le dimanche 17 janvier\, Rochefort démarre l'année en fanfare avec un double concert au Palais des Congrès.
 END:VEVENT
 BEGIN:VEVENT
+UID:26642dc87ee9b7dd7a27256015a507fd@poster.kultureouest.fr
+DTSTAMP:20270120T170000Z
+DTSTART;TZID=Europe/Paris:20270120T180000
+DTEND;TZID=Europe/Paris:20270120T183000
+SUMMARY:📣 Post réseaux : Fredo des Ogres de Barback et Clarisse Catarino à Château-d'Oléron
+DESCRIPTION:Le temps d'une pause dans l'aventure collective\, l'un des Ogres de Barback pose son sac à Oléron pour un tour de chant e
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 DTSTART;TZID=Europe/Paris:20270219T180000
