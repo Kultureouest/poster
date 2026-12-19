@@ -1582,6 +1582,14 @@ SUMMARY:📣 Post réseaux : Oum Pa Pa ! Opus 2 : D'Cybèles enflamme la salle J
 DESCRIPTION:Le rire et la musique s'invitent à la salle Jean Gabin pour un deuxième tour de piste survitaminé.
 END:VEVENT
 BEGIN:VEVENT
+UID:e7fb78e9a9f49ee526bee5745437502b@poster.kultureouest.fr
+DTSTAMP:20270113T170000Z
+DTSTART;TZID=Europe/Paris:20270113T180000
+DTEND;TZID=Europe/Paris:20270113T183000
+SUMMARY:📣 Post réseaux : Concert pour petites oreilles : à la découverte de la harpe
+DESCRIPTION:Et si la toute première rencontre musicale des tout-petits se faisait au son de la harpe ? Les Cabanes Urbaines ouvrent 
+END:VEVENT
+BEGIN:VEVENT
 UID:5b01d43163b39b4fc2b9d7c3edcfb45c@poster.kultureouest.fr
 DTSTAMP:20270114T050000Z
 DTSTART;TZID=Europe/Paris:20270114T060000
