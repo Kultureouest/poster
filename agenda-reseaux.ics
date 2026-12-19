@@ -1550,6 +1550,14 @@ SUMMARY:📣 Post réseaux : Soirée disco funk à Rochefort : Gilou Modjet Mach
 DESCRIPTION:Rochefort démarre 2027 en paillettes et en sueur : le Clos Lapérouse ouvre son port de plaisance à une soirée qui ne res
 END:VEVENT
 BEGIN:VEVENT
+UID:91ecdeadd6629cecd2c1816b256e9138@poster.kultureouest.fr
+DTSTAMP:20270107T170000Z
+DTSTART;TZID=Europe/Paris:20270107T180000
+DTEND;TZID=Europe/Paris:20270107T183000
+SUMMARY:📣 Post réseaux : L'AMPLI Coupe le jus : projection concert à Rochefort
+DESCRIPTION:Et si un concert pouvait se revivre une seconde fois\, aussi fort que la première ? C'est le pari de « L'AMPLI Coupe le j
+END:VEVENT
+BEGIN:VEVENT
 UID:0136ce0a3b41b6bd219d6b09ce403eea@poster.kultureouest.fr
 DTSTAMP:20270108T170000Z
 DTSTART;TZID=Europe/Paris:20270108T180000
