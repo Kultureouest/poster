@@ -1670,6 +1670,14 @@ SUMMARY:📣 Post réseaux : Les Innocents et Bonbon Vodou en concert à Matha
 DESCRIPTION:À Matha\, la salle des fêtes vibre pour clôturer un week-end musical placé sous le signe de la pop et des sonorités métis
 END:VEVENT
 BEGIN:VEVENT
+UID:1c3408c5222177c1f763a6e4812a6c73@poster.kultureouest.fr
+DTSTAMP:20270122T170000Z
+DTSTART;TZID=Europe/Paris:20270122T180000
+DTEND;TZID=Europe/Paris:20270122T183000
+SUMMARY:📣 Post réseaux : The King's Singers en concert à La Coursive\, La Rochelle
+DESCRIPTION:The King's Singers posent leurs valises à La Coursive pour un rendez-vous rare.
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 DTSTART;TZID=Europe/Paris:20270219T180000
