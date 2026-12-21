@@ -1558,6 +1558,14 @@ SUMMARY:📣 Post réseaux : L'AMPLI Coupe le jus : projection concert à Rochef
 DESCRIPTION:Et si un concert pouvait se revivre une seconde fois\, aussi fort que la première ? C'est le pari de « L'AMPLI Coupe le j
 END:VEVENT
 BEGIN:VEVENT
+UID:217acffdf3dca3c7d429436f0f6a143c@poster.kultureouest.fr
+DTSTAMP:20270108T110000Z
+DTSTART;TZID=Europe/Paris:20270108T120000
+DTEND;TZID=Europe/Paris:20270108T123000
+SUMMARY:📣 Post réseaux : Miossec en concert à La Sirène\, La Rochelle
+DESCRIPTION:Le Finistérien aux mots rugueux et à la voix éraillée revient hanter les salles\, le temps d'une soirée à ne pas manquer 
+END:VEVENT
+BEGIN:VEVENT
 UID:0136ce0a3b41b6bd219d6b09ce403eea@poster.kultureouest.fr
 DTSTAMP:20270108T170000Z
 DTSTART;TZID=Europe/Paris:20270108T180000
