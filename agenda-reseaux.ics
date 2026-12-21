@@ -1638,6 +1638,14 @@ SUMMARY:📣 Post réseaux : Fredo des Ogres de Barback et Clarisse Catarino à 
 DESCRIPTION:Le temps d'une pause dans l'aventure collective\, l'un des Ogres de Barback pose son sac à Oléron pour un tour de chant e
 END:VEVENT
 BEGIN:VEVENT
+UID:6db4c1760d56ae011332364f880d217f@poster.kultureouest.fr
+DTSTAMP:20270121T170000Z
+DTSTART;TZID=Europe/Paris:20270121T180000
+DTEND;TZID=Europe/Paris:20270121T183000
+SUMMARY:📣 Post réseaux : Les Innocents et Bonbon Vodou en concert à Matha
+DESCRIPTION:À Matha\, la salle des fêtes vibre pour clôturer un week-end musical placé sous le signe de la pop et des sonorités métis
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 DTSTART;TZID=Europe/Paris:20270219T180000
