@@ -1590,6 +1590,14 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:d60739c888972912fa9e3da47dd7698e@poster.kultureouest.fr
+DTSTAMP:20270112T110000Z
+DTSTART;TZID=Europe/Paris:20270112T120000
+DTEND;TZID=Europe/Paris:20270112T123000
+SUMMARY:📣 Post réseaux : Marie-Madeleine – par excès de tendresse : un spectacle musical à l'église Notre-Dame de Royan
+DESCRIPTION:Et si Marie-Madeleine racontait elle-même son histoire\, en chansons\, entre les pierres de l'église Notre-Dame de Royan ?
+END:VEVENT
+BEGIN:VEVENT
 UID:d8ca6b8d580a05d98ec85c22768c6331@poster.kultureouest.fr
 DTSTAMP:20270112T170000Z
 DTSTART;TZID=Europe/Paris:20270112T180000
