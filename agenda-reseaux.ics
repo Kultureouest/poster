@@ -1550,6 +1550,14 @@ SUMMARY:📣 Post réseaux : Soirée disco funk à Rochefort : Gilou Modjet Mach
 DESCRIPTION:Rochefort démarre 2027 en paillettes et en sueur : le Clos Lapérouse ouvre son port de plaisance à une soirée qui ne res
 END:VEVENT
 BEGIN:VEVENT
+UID:667e602d325d0700599f9f4675f8b656@poster.kultureouest.fr
+DTSTAMP:20270107T110000Z
+DTSTART;TZID=Europe/Paris:20270107T120000
+DTEND;TZID=Europe/Paris:20270107T123000
+SUMMARY:📣 Post réseaux : Concerts du Nouvel An de l'Orchestre d'Harmonie à La Rochelle
+DESCRIPTION:Pour saluer l'arrivée de 2027\, l'Orchestre d'Harmonie de la Ville de La Rochelle investit le Théâtre Verdière pour deux 
+END:VEVENT
+BEGIN:VEVENT
 UID:91ecdeadd6629cecd2c1816b256e9138@poster.kultureouest.fr
 DTSTAMP:20270107T170000Z
 DTSTART;TZID=Europe/Paris:20270107T180000
