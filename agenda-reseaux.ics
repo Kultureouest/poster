@@ -1598,6 +1598,14 @@ SUMMARY:📣 Post réseaux : Oum Pa Pa ! Opus 2 : D'Cybèles enflamme la salle J
 DESCRIPTION:Le rire et la musique s'invitent à la salle Jean Gabin pour un deuxième tour de piste survitaminé.
 END:VEVENT
 BEGIN:VEVENT
+UID:c4ea5f61bbd327a842af634e6072810a@poster.kultureouest.fr
+DTSTAMP:20270113T110000Z
+DTSTART;TZID=Europe/Paris:20270113T120000
+DTEND;TZID=Europe/Paris:20270113T123000
+SUMMARY:📣 Post réseaux : Cotonete en concert à Rochefort : jazz-funk et cuivres au Théâtre de la Coupe d'Or
+DESCRIPTION:Le jazz-funk électrique de Cotonete débarque au Théâtre de la Coupe d'Or pour une soirée groove et brésilienne.
+END:VEVENT
+BEGIN:VEVENT
 UID:e7fb78e9a9f49ee526bee5745437502b@poster.kultureouest.fr
 DTSTAMP:20270113T170000Z
 DTSTART;TZID=Europe/Paris:20270113T180000
