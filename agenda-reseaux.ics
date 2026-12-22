@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d9df8f885abbd7b9bc55a1766266a332@poster.kultureouest.fr
-DTSTAMP:20260923T043800Z
-DTSTART;TZID=Europe/Paris:20260923T063800
-DTEND;TZID=Europe/Paris:20260923T070800
-SUMMARY:✅ Publié : Brocante & Vide-grenier de Bourcefranc-Le Chapus
-DESCRIPTION:🛍️ Dimanche 27 septembre\, direction Bourcefranc-Le Chapus pour une journée entière consacrée à la chine et aux bonnes af
-END:VEVENT
-BEGIN:VEVENT
 UID:77fa7ef9ba231754ae4b4157d439fc62@poster.kultureouest.fr
 DTSTAMP:20260923T100800Z
 DTSTART;TZID=Europe/Paris:20260923T120800
