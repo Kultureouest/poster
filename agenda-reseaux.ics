@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c3cd7f27a9fa5a50f467cc85c0a6a4cf@poster.kultureouest.fr
-DTSTAMP:20260923T142800Z
-DTSTART;TZID=Europe/Paris:20260923T162800
-DTEND;TZID=Europe/Paris:20260923T165800
-SUMMARY:✅ Publié : Fête de la Rentrée à Saint-Nazaire-sur-Charente : jeux\, goûter et convivialité
-DESCRIPTION:La rentrée se fête aussi entre voisins : à Saint-Nazaire-sur-Charente\, petits et grands sont attendus pour un après-midi
-END:VEVENT
-BEGIN:VEVENT
 UID:3846099139933dc29d3d78f3ec156a1f@poster.kultureouest.fr
 DTSTAMP:20260923T160800Z
 DTSTART;TZID=Europe/Paris:20260923T180800
