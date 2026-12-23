@@ -1534,6 +1534,14 @@ SUMMARY:📣 Post réseaux : Brocante de l'Arsenal : un nouveau rendez-vous mens
 DESCRIPTION:Un nouveau rendez-vous chiné à souhait vient d'éclore sur les quais de Rochefort.
 END:VEVENT
 BEGIN:VEVENT
+UID:87eb02f40b399128001fa8f1761d0c47@poster.kultureouest.fr
+DTSTAMP:20270104T170000Z
+DTSTART;TZID=Europe/Paris:20270104T180000
+DTEND;TZID=Europe/Paris:20270104T183000
+SUMMARY:📣 Post réseaux : BB Lecteurs à la médiathèque de Marennes : l'éveil à la lecture dès 0 an
+DESCRIPTION:Les tout-petits ont rendez-vous avec les livres à la médiathèque de Marennes !
+END:VEVENT
+BEGIN:VEVENT
 UID:fcaacfd2648b3e567735e14fb85a07f3@poster.kultureouest.fr
 DTSTAMP:20270106T170000Z
 DTSTART;TZID=Europe/Paris:20270106T180000
