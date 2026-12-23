@@ -1566,6 +1566,14 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:218386301b590b29cd8d2258495e0269@poster.kultureouest.fr
+DTSTAMP:20270111T170000Z
+DTSTART;TZID=Europe/Paris:20270111T180000
+DTEND;TZID=Europe/Paris:20270111T183000
+SUMMARY:📣 Post réseaux : Vente spéciale Art populaire\, brut ou naïf - Emmaüs Saint-Agnant
+DESCRIPTION:Saint-Agnant invite les amateurs de belles surprises à chiner du côté de l'art populaire\, brut ou naïf\, le temps d'une v
+END:VEVENT
+BEGIN:VEVENT
 UID:785779c55b7eb5d4971f7808b2baf095@poster.kultureouest.fr
 DTSTAMP:20270112T050000Z
 DTSTART;TZID=Europe/Paris:20270112T060000
