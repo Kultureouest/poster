@@ -1494,6 +1494,14 @@ SUMMARY:📣 Post réseaux : Rando Gourmande au Marais
 DESCRIPTION:Chausser ses baskets\, remplir sa gourde et partir à la rencontre des marais charentais : voilà le programme d'un dimanch
 END:VEVENT
 BEGIN:VEVENT
+UID:d617bf12e995d8c628c49f34c6f5667c@poster.kultureouest.fr
+DTSTAMP:20261224T104000Z
+DTSTART;TZID=Europe/Paris:20261224T114000
+DTEND;TZID=Europe/Paris:20261224T121000
+SUMMARY:📣 Post réseaux : NAF ! Le Nouvel An Forte
+DESCRIPTION:Rochefort inaugure 2027 en musique avec la toute première édition de « NAF ! Le Nouvel An Forte »\, une soirée pensée pou
+END:VEVENT
+BEGIN:VEVENT
 UID:262218f8d616cc705831862f2489bcb2@poster.kultureouest.fr
 DTSTAMP:20261226T170000Z
 DTSTART;TZID=Europe/Paris:20261226T180000
