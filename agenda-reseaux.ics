@@ -1550,6 +1550,14 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:785779c55b7eb5d4971f7808b2baf095@poster.kultureouest.fr
+DTSTAMP:20270112T050000Z
+DTSTART;TZID=Europe/Paris:20270112T060000
+DTEND;TZID=Europe/Paris:20270112T063000
+SUMMARY:📣 Post réseaux : Bal Trad organisé par Les Échardrits
+DESCRIPTION:Quand les violons et accordéons de Feu Nouvia envahissent le complexe de Tonnay-Charente\, la soirée promet d'être chaleu
+END:VEVENT
+BEGIN:VEVENT
 UID:d60739c888972912fa9e3da47dd7698e@poster.kultureouest.fr
 DTSTAMP:20270112T110000Z
 DTSTART;TZID=Europe/Paris:20270112T120000
