@@ -1518,6 +1518,14 @@ SUMMARY:📣 Post réseaux : Soirée disco funk à Rochefort : Gilou Modjet Mach
 DESCRIPTION:Rochefort démarre 2027 en paillettes et en sueur : le Clos Lapérouse ouvre son port de plaisance à une soirée qui ne res
 END:VEVENT
 BEGIN:VEVENT
+UID:d1bf1fbd1f4afc540e5069ac720e6fa4@poster.kultureouest.fr
+DTSTAMP:20270107T050000Z
+DTSTART;TZID=Europe/Paris:20270107T060000
+DTEND;TZID=Europe/Paris:20270107T063000
+SUMMARY:📣 Post réseaux : La Chorale Beatles fait vibrer Marans en janvier 2027
+DESCRIPTION:Samedi 9 janvier\, Marans invite petits et grands à (re)plonger dans l'univers intemporel des Beatles\, le temps d'une soi
+END:VEVENT
+BEGIN:VEVENT
 UID:667e602d325d0700599f9f4675f8b656@poster.kultureouest.fr
 DTSTAMP:20270107T110000Z
 DTSTART;TZID=Europe/Paris:20270107T120000
