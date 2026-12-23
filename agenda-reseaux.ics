@@ -1494,6 +1494,14 @@ SUMMARY:📣 Post réseaux : Noël Punkrock des Tornados : Kiss Cam et Over The 
 DESCRIPTION:Pour clore l'année en mode pogo plutôt que bûche\, les Tornados remettent ça avec un Noël 100% punkrock à Raisin & Bulles
 END:VEVENT
 BEGIN:VEVENT
+UID:a9c513a45ab98ce170c70cd6f5f70009@poster.kultureouest.fr
+DTSTAMP:20261227T170000Z
+DTSTART;TZID=Europe/Paris:20261227T180000
+DTEND;TZID=Europe/Paris:20261227T183000
+SUMMARY:📣 Post réseaux : Pickleball en famille à Marennes : une initiation gratuite pendant les vacances de Noël
+DESCRIPTION:Envie de découvrir un sport qui monte pendant les vacances de Noël ? Rendez-vous à Marennes pour une initiation au pickl
+END:VEVENT
+BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
 DTSTAMP:20261231T170000Z
 DTSTART;TZID=Europe/Paris:20261231T180000
