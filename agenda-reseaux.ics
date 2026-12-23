@@ -1478,6 +1478,14 @@ SUMMARY:📣 Post réseaux : Bal du Nouvel An La Rochelle 2027 : karaoké festif
 DESCRIPTION:2027 démarrera en musique et en chansons\, au pied de la tour Saint-Nicolas.
 END:VEVENT
 BEGIN:VEVENT
+UID:90f28eaaeb4d28132480ee68a687e7e0@poster.kultureouest.fr
+DTSTAMP:20261223T164000Z
+DTSTART;TZID=Europe/Paris:20261223T174000
+DTEND;TZID=Europe/Paris:20261223T181000
+SUMMARY:📣 Post réseaux : Journée Musique avec Captain Chris - Colette du Marché
+DESCRIPTION:La Rochelle prolonge la magie des fêtes avec une Journée Musique festive et conviviale chez Colette du Marché\, à deux pa
+END:VEVENT
+BEGIN:VEVENT
 UID:d221d55d67b83f08f1430dc49de29f6b@poster.kultureouest.fr
 DTSTAMP:20261224T065500Z
 DTSTART;TZID=Europe/Paris:20261224T075500
