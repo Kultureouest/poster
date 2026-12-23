@@ -1670,6 +1670,14 @@ SUMMARY:📣 Post réseaux : The King's Singers en concert à La Coursive\, La R
 DESCRIPTION:The King's Singers posent leurs valises à La Coursive pour un rendez-vous rare.
 END:VEVENT
 BEGIN:VEVENT
+UID:ea64fdb6e438ebe6a898314578821507@poster.kultureouest.fr
+DTSTAMP:20270128T170000Z
+DTSTART;TZID=Europe/Paris:20270128T180000
+DTEND;TZID=Europe/Paris:20270128T183000
+SUMMARY:📣 Post réseaux : Grande Soirée Rockabilly à Aytré : stage\, concert et pin-up au Taquet
+DESCRIPTION:Aytré s'apprête à vivre une nuit rock et swing inoubliable avec la Grande Soirée Rockabilly\, organisée au Taquet.
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 DTSTART;TZID=Europe/Paris:20270219T180000
