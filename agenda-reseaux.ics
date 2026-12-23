@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bab5e1207fbfd0bd3dc021d31c70bbba@poster.kultureouest.fr
-DTSTAMP:20260924T043200Z
-DTSTART;TZID=Europe/Paris:20260924T063200
-DTEND;TZID=Europe/Paris:20260924T070200
-SUMMARY:✅ Publié : Fort Boyard Défi Va'a : Fouras vibre au rythme de la Polynésie
-DESCRIPTION:🌺 Le temps d'un week-end\, la Grande Plage de Fouras troque ses galets contre le sable fin du Fenua et vibre au rythme de
-END:VEVENT
-BEGIN:VEVENT
 UID:8bc27a014206f0c931d7ed6b5937d920@poster.kultureouest.fr
 DTSTAMP:20260924T103800Z
 DTSTART;TZID=Europe/Paris:20260924T123800
