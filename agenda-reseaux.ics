@@ -1470,6 +1470,14 @@ SUMMARY:✅ Publié : Feu d'artifice à la Citadelle du Château-d'Oléron 2026
 DESCRIPTION:Et si l'année se terminait sous un ciel embrasé\, en famille\, au pied des remparts de la Citadelle ?
 END:VEVENT
 BEGIN:VEVENT
+UID:fc1a98a4a50e77881e78f27cfb9fd16b@poster.kultureouest.fr
+DTSTAMP:20261223T104000Z
+DTSTART;TZID=Europe/Paris:20261223T114000
+DTEND;TZID=Europe/Paris:20261223T121000
+SUMMARY:📣 Post réseaux : Bal du Nouvel An La Rochelle 2027 : karaoké festif au pied de la tour Saint-Nicolas
+DESCRIPTION:2027 démarrera en musique et en chansons\, au pied de la tour Saint-Nicolas.
+END:VEVENT
+BEGIN:VEVENT
 UID:d221d55d67b83f08f1430dc49de29f6b@poster.kultureouest.fr
 DTSTAMP:20261224T065500Z
 DTSTART;TZID=Europe/Paris:20261224T075500
