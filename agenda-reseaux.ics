@@ -1462,6 +1462,14 @@ SUMMARY:✅ Publié : La Nature s'expose à l'Espace Nature de Rochefort
 DESCRIPTION:La nature s'invite en plein cœur de Rochefort\, place Colbert\, pour une exposition qui se savoure au rythme des promenade
 END:VEVENT
 BEGIN:VEVENT
+UID:d221d55d67b83f08f1430dc49de29f6b@poster.kultureouest.fr
+DTSTAMP:20261224T065500Z
+DTSTART;TZID=Europe/Paris:20261224T075500
+DTEND;TZID=Europe/Paris:20261224T082500
+SUMMARY:📣 Post réseaux : Rando Gourmande au Marais
+DESCRIPTION:Chausser ses baskets\, remplir sa gourde et partir à la rencontre des marais charentais : voilà le programme d'un dimanch
+END:VEVENT
+BEGIN:VEVENT
 UID:262218f8d616cc705831862f2489bcb2@poster.kultureouest.fr
 DTSTAMP:20261226T170000Z
 DTSTART;TZID=Europe/Paris:20261226T180000
