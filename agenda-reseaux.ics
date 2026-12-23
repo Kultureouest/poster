@@ -1462,6 +1462,14 @@ SUMMARY:✅ Publié : La Nature s'expose à l'Espace Nature de Rochefort
 DESCRIPTION:La nature s'invite en plein cœur de Rochefort\, place Colbert\, pour une exposition qui se savoure au rythme des promenade
 END:VEVENT
 BEGIN:VEVENT
+UID:5fcba958d039839a63bb855914df30b9@poster.kultureouest.fr
+DTSTAMP:20261223T084500Z
+DTSTART;TZID=Europe/Paris:20261223T094500
+DTEND;TZID=Europe/Paris:20261223T101500
+SUMMARY:📣 Post réseaux : Feu d'artifice à la Citadelle du Château-d'Oléron 2026
+DESCRIPTION:Et si l'année se terminait sous un ciel embrasé\, en famille\, au pied des remparts de la Citadelle ?
+END:VEVENT
+BEGIN:VEVENT
 UID:d221d55d67b83f08f1430dc49de29f6b@poster.kultureouest.fr
 DTSTAMP:20261224T065500Z
 DTSTART;TZID=Europe/Paris:20261224T075500
