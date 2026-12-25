@@ -1510,6 +1510,14 @@ SUMMARY:📣 Post réseaux : BB Lecteurs à la médiathèque de Marennes : l'év
 DESCRIPTION:Les tout-petits ont rendez-vous avec les livres à la médiathèque de Marennes !
 END:VEVENT
 BEGIN:VEVENT
+UID:982459fa0f046c41a70c9fa1eb8b1dd4@poster.kultureouest.fr
+DTSTAMP:20270105T052000Z
+DTSTART;TZID=Europe/Paris:20270105T062000
+DTEND;TZID=Europe/Paris:20270105T065000
+SUMMARY:📣 Post réseaux : Nouvel An Fanfare à Rochefort : un concert pour démarrer 2027 en musique
+DESCRIPTION:Rochefort démarre 2027 en musique\, avec un après-midi placé sous le signe du souffle et des cuivres au Palais des Congrè
+END:VEVENT
+BEGIN:VEVENT
 UID:fcaacfd2648b3e567735e14fb85a07f3@poster.kultureouest.fr
 DTSTAMP:20270106T170000Z
 DTSTART;TZID=Europe/Paris:20270106T180000
