@@ -1526,6 +1526,14 @@ SUMMARY:📣 Post réseaux : L'AMPLI Coupe le jus : projection concert à Rochef
 DESCRIPTION:Et si un concert pouvait se revivre une seconde fois\, aussi fort que la première ? C'est le pari de « L'AMPLI Coupe le j
 END:VEVENT
 BEGIN:VEVENT
+UID:afcfd7eba1a70f962ca3554f0526075e@poster.kultureouest.fr
+DTSTAMP:20270108T050000Z
+DTSTART;TZID=Europe/Paris:20270108T060000
+DTEND;TZID=Europe/Paris:20270108T063000
+SUMMARY:📣 Post réseaux : Course de l'Épiphanie à Fouras-les-Bains : 18e édition le 10 janvier 2027
+DESCRIPTION:Dimanche 10 janvier 2027\, Fouras-les-Bains troque les bonnes résolutions contre les baskets le temps d'une matinée sport
+END:VEVENT
+BEGIN:VEVENT
 UID:217acffdf3dca3c7d429436f0f6a143c@poster.kultureouest.fr
 DTSTAMP:20270108T110000Z
 DTSTART;TZID=Europe/Paris:20270108T120000
