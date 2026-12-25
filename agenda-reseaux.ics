@@ -1574,6 +1574,14 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:b2c6803d2423eb3964f0dec29547fd10@poster.kultureouest.fr
+DTSTAMP:20270111T110000Z
+DTSTART;TZID=Europe/Paris:20270111T120000
+DTEND;TZID=Europe/Paris:20270111T123000
+SUMMARY:📣 Post réseaux : Café réparation à Saint-Jean-de-Liversay : donnez une seconde vie à vos objets
+DESCRIPTION:Et si vos appareils en panne méritaient une seconde chance avant la poubelle ?
+END:VEVENT
+BEGIN:VEVENT
 UID:218386301b590b29cd8d2258495e0269@poster.kultureouest.fr
 DTSTAMP:20270111T170000Z
 DTSTART;TZID=Europe/Paris:20270111T180000
