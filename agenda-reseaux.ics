@@ -1678,6 +1678,14 @@ SUMMARY:📣 Post réseaux : Fredo des Ogres de Barback et Clarisse Catarino à 
 DESCRIPTION:Le temps d'une pause dans l'aventure collective\, l'un des Ogres de Barback pose son sac à Oléron pour un tour de chant e
 END:VEVENT
 BEGIN:VEVENT
+UID:637908f49ed5d385e04dd79867becfa3@poster.kultureouest.fr
+DTSTAMP:20270121T110000Z
+DTSTART;TZID=Europe/Paris:20270121T120000
+DTEND;TZID=Europe/Paris:20270121T123000
+SUMMARY:📣 Post réseaux : Super Loto de l'APE à Moëze : une soirée conviviale pour tenter sa chance
+DESCRIPTION:À Moëze\, les amateurs de loto ont rendez-vous pour une soirée pleine de suspense et de jolis lots à décrocher.
+END:VEVENT
+BEGIN:VEVENT
 UID:6db4c1760d56ae011332364f880d217f@poster.kultureouest.fr
 DTSTAMP:20270121T170000Z
 DTSTART;TZID=Europe/Paris:20270121T180000
