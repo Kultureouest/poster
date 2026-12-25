@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Pickleball en famille à Marennes : une initiation 
 DESCRIPTION:Envie de découvrir un sport qui monte pendant les vacances de Noël ? Rendez-vous à Marennes pour une initiation au pickl
 END:VEVENT
 BEGIN:VEVENT
+UID:b406e6ad3a82c9c43e7ee5c6322c6a0e@poster.kultureouest.fr
+DTSTAMP:20261229T170000Z
+DTSTART;TZID=Europe/Paris:20261229T180000
+DTEND;TZID=Europe/Paris:20261229T183000
+SUMMARY:📣 Post réseaux : Feu d'artifice du Nouvel An - Les Portes-en-Ré
+DESCRIPTION:Le marais communal des Portes-en-Ré s'embrase pour saluer l'arrivée de la nouvelle année !
+END:VEVENT
+BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
 DTSTAMP:20261231T170000Z
 DTSTART;TZID=Europe/Paris:20261231T180000
