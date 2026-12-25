@@ -1694,6 +1694,14 @@ SUMMARY:📣 Post réseaux : The King's Singers en concert à La Coursive\, La R
 DESCRIPTION:The King's Singers posent leurs valises à La Coursive pour un rendez-vous rare.
 END:VEVENT
 BEGIN:VEVENT
+UID:82cc3d9a8df89a407fbad45ecf468693@poster.kultureouest.fr
+DTSTAMP:20270128T110000Z
+DTSTART;TZID=Europe/Paris:20270128T120000
+DTEND;TZID=Europe/Paris:20270128T123000
+SUMMARY:📣 Post réseaux : La Nocturne de l'Île Madame
+DESCRIPTION:Envie de démarrer 2027 par un défi hors du commun\, entre terre et mer\, sous les étoiles ? Rendez-vous à Port-des-Barques
+END:VEVENT
+BEGIN:VEVENT
 UID:ea64fdb6e438ebe6a898314578821507@poster.kultureouest.fr
 DTSTAMP:20270128T170000Z
 DTSTART;TZID=Europe/Paris:20270128T180000
