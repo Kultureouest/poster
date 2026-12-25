@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Pickleball en famille à Marennes : une initiation 
 DESCRIPTION:Envie de découvrir un sport qui monte pendant les vacances de Noël ? Rendez-vous à Marennes pour une initiation au pickl
 END:VEVENT
 BEGIN:VEVENT
+UID:73596a7f3bd288386ce87099ad379479@poster.kultureouest.fr
+DTSTAMP:20261228T170000Z
+DTSTART;TZID=Europe/Paris:20261228T180000
+DTEND;TZID=Europe/Paris:20261228T183000
+SUMMARY:📣 Post réseaux : Exposition "Écoute les oiseaux" à la médiathèque de Marennes
+DESCRIPTION:Et si on apprenait à reconnaître le chant des mésanges et des rouges-gorges du jardin ? La médiathèque de Marennes-Hiers
+END:VEVENT
+BEGIN:VEVENT
 UID:b406e6ad3a82c9c43e7ee5c6322c6a0e@poster.kultureouest.fr
 DTSTAMP:20261229T170000Z
 DTSTART;TZID=Europe/Paris:20261229T180000
