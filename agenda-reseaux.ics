@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1970f01f411dcf91bd980ceb9c9fb013@poster.kultureouest.fr
-DTSTAMP:20260926T103200Z
-DTSTART;TZID=Europe/Paris:20260926T123200
-DTEND;TZID=Europe/Paris:20260926T130200
-SUMMARY:✅ Publié : Vide-greniers de Nuaillé d'Aunis : chinez le 27 septembre 2026
-DESCRIPTION:🛍️ Envie de dénicher une pépite au détour d'un stand ? Le vide-greniers de Nuaillé d'Aunis vous attend pour une journée 
-END:VEVENT
-BEGIN:VEVENT
 UID:8ee234d608ec13f682b95e3b25d94f8e@poster.kultureouest.fr
 DTSTAMP:20260926T164600Z
 DTSTART;TZID=Europe/Paris:20260926T184600
