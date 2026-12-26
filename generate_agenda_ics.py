@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Genere agenda-reseaux.ics a partir des jobs en attente (file/*.json)
-et des jobs deja publies (done/*.json). Stdlib seule."""
+"""Genere agenda-reseaux.ics a partir des jobs en attente (file/*.json),
+des jobs deja publies (done/*.json) et des publications externes
+programmees ailleurs (agenda/*.json). Stdlib seule."""
 import glob, json, datetime, hashlib
 
 # Historique des posts publies conserve dans le calendrier, en jours.
@@ -75,6 +76,21 @@ def main():
     # 2) Jobs en attente (file/) -> marques "Post reseaux".
     #    Si un job est deja connu comme publie, la version publiee gagne.
     for d in lire("file/*.json"):
+        uid = cle(d)
+        if uid in par_uid:
+            continue
+        d["_publie"] = False
+        par_uid[uid] = d
+
+    # 2b) Publications externes deja programmees (agenda/) -> marques
+    #     "Post reseaux" des leur programmation.
+    #     Ces fichiers ne sont JAMAIS lus par run_file.py : ils ne sont
+    #     donc jamais publies par l'Action. Ils servent uniquement a
+    #     afficher dans l'agenda une publication programmee ailleurs
+    #     (ex. Muse), des sa programmation. Quand la publication est
+    #     confirmee, le fichier est deplace dans done/ et l'evenement
+    #     bascule en "Publie" (meme UID, donc mise a jour sur place).
+    for d in lire("agenda/*.json"):
         uid = cle(d)
         if uid in par_uid:
             continue
