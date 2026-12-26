@@ -1486,6 +1486,14 @@ SUMMARY:📣 Post réseaux : Loto Spécial Galette des Rois à Mireuil\, La Roch
 DESCRIPTION:Entre galette et cartons de loto\, le quartier de Mireuil s'apprête à vivre un après-midi gourmand placé sous le signe du
 END:VEVENT
 BEGIN:VEVENT
+UID:140141770dac48bf78847b86b2d78cce@poster.kultureouest.fr
+DTSTAMP:20261230T110000Z
+DTSTART;TZID=Europe/Paris:20261230T120000
+DTEND;TZID=Europe/Paris:20261230T123000
+SUMMARY:📣 Post réseaux : Feu d'artifice du Réveillon à Arvert
+DESCRIPTION:À Arvert\, le ciel s'illumine pour clôturer l'année en beauté.
+END:VEVENT
+BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
 DTSTAMP:20261231T170000Z
 DTSTART;TZID=Europe/Paris:20261231T180000
