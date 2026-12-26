@@ -1710,6 +1710,14 @@ SUMMARY:📣 Post réseaux : Nouvel An Fanfare 2027 à Rochefort : Vents Marine 
 DESCRIPTION:Le dimanche 17 janvier\, Rochefort démarre l'année en fanfare avec un double concert au Palais des Congrès.
 END:VEVENT
 BEGIN:VEVENT
+UID:37abeb025bc480440d81f9efe4ef17e1@poster.kultureouest.fr
+DTSTAMP:20270119T170000Z
+DTSTART;TZID=Europe/Paris:20270119T180000
+DTEND;TZID=Europe/Paris:20270119T183000
+SUMMARY:📣 Post réseaux : Dromensa – Danse\, conte & chant à Marennes
+DESCRIPTION:À Marennes\, un spectacle gratuit retrace mille ans de route tzigane en danse\, conte et chant.
+END:VEVENT
+BEGIN:VEVENT
 UID:5165b6bcb5d1c83881b051d1a92f7760@poster.kultureouest.fr
 DTSTAMP:20270120T110000Z
 DTSTART;TZID=Europe/Paris:20270120T120000
