@@ -1542,6 +1542,14 @@ SUMMARY:📣 Post réseaux : Nouvel An Fanfare à Rochefort : un concert pour d�
 DESCRIPTION:Rochefort démarre 2027 en musique\, avec un après-midi placé sous le signe du souffle et des cuivres au Palais des Congrè
 END:VEVENT
 BEGIN:VEVENT
+UID:78ca7f88ed5d4ff59488d8b21b59214a@poster.kultureouest.fr
+DTSTAMP:20270106T050000Z
+DTSTART;TZID=Europe/Paris:20270106T060000
+DTEND;TZID=Europe/Paris:20270106T063000
+SUMMARY:📣 Post réseaux : Comptage hivernal des Oiseaux des jardins — LPO
+DESCRIPTION:Et si\, un week-end de janvier\, on comptait les oiseaux de son jardin ? 🐦❄️
+END:VEVENT
+BEGIN:VEVENT
 UID:fcaacfd2648b3e567735e14fb85a07f3@poster.kultureouest.fr
 DTSTAMP:20270106T170000Z
 DTSTART;TZID=Europe/Paris:20270106T180000
