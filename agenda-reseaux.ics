@@ -1434,7 +1434,7 @@ UID:262218f8d616cc705831862f2489bcb2@poster.kultureouest.fr
 DTSTAMP:20261226T170000Z
 DTSTART;TZID=Europe/Paris:20261226T180000
 DTEND;TZID=Europe/Paris:20261226T183000
-SUMMARY:📣 Post réseaux : Noël Punkrock des Tornados : Kiss Cam et Over The Stars enflamment La Rochelle
+SUMMARY:✅ Publié : Noël Punkrock des Tornados : Kiss Cam et Over The Stars enflamment La Rochelle
 DESCRIPTION:Pour clore l'année en mode pogo plutôt que bûche\, les Tornados remettent ça avec un Noël 100% punkrock à Raisin & Bulles
 END:VEVENT
 BEGIN:VEVENT
@@ -1460,6 +1460,14 @@ DTSTART;TZID=Europe/Paris:20261227T180000
 DTEND;TZID=Europe/Paris:20261227T183000
 SUMMARY:📣 Post réseaux : Pickleball en famille à Marennes : une initiation gratuite pendant les vacances de Noël
 DESCRIPTION:Envie de découvrir un sport qui monte pendant les vacances de Noël ? Rendez-vous à Marennes pour une initiation au pickl
+END:VEVENT
+BEGIN:VEVENT
+UID:617d824364a2bb11b118efa51ddaec6d@poster.kultureouest.fr
+DTSTAMP:20261228T050000Z
+DTSTART;TZID=Europe/Paris:20261228T060000
+DTEND;TZID=Europe/Paris:20261228T063000
+SUMMARY:📣 Post réseaux : Puces des couturières — L'Houmeau
+DESCRIPTION:Il y a des rendez-vous qu'on ne manque pas quand on aime coudre\, tricoter ou chiner de belles matières. 🧵
 END:VEVENT
 BEGIN:VEVENT
 UID:73596a7f3bd288386ce87099ad379479@poster.kultureouest.fr
