@@ -1646,6 +1646,14 @@ SUMMARY:📣 Post réseaux : Oum Pa Pa ! Opus 2 : D'Cybèles enflamme la salle J
 DESCRIPTION:Le rire et la musique s'invitent à la salle Jean Gabin pour un deuxième tour de piste survitaminé.
 END:VEVENT
 BEGIN:VEVENT
+UID:c3b7d6ee3cf87bf7535364738ce76932@poster.kultureouest.fr
+DTSTAMP:20270113T050000Z
+DTSTART;TZID=Europe/Paris:20270113T060000
+DTEND;TZID=Europe/Paris:20270113T063000
+SUMMARY:📣 Post réseaux : Escales musicales : de Madrid à Buenos Aires à Saintes
+DESCRIPTION:Le temps d'une soirée\, la guitare et le quatuor à cordes embarquent le public pour un voyage musical de Madrid à Buenos 
+END:VEVENT
+BEGIN:VEVENT
 UID:c4ea5f61bbd327a842af634e6072810a@poster.kultureouest.fr
 DTSTAMP:20270113T110000Z
 DTSTART;TZID=Europe/Paris:20270113T120000
