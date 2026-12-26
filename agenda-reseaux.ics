@@ -1446,6 +1446,22 @@ SUMMARY:📣 Post réseaux : Noël Punkrock des Tornados : Kiss Cam et Over The 
 DESCRIPTION:Pour clore l'année en mode pogo plutôt que bûche\, les Tornados remettent ça avec un Noël 100% punkrock à Raisin & Bulles
 END:VEVENT
 BEGIN:VEVENT
+UID:d878daa4ec9d4c9f32bb7b5b0c86ec3d@poster.kultureouest.fr
+DTSTAMP:20261227T050000Z
+DTSTART;TZID=Europe/Paris:20261227T060000
+DTEND;TZID=Europe/Paris:20261227T063000
+SUMMARY:📣 Post réseaux : Stage Noël peinture-pastel — AP'ART\, Rochefort
+DESCRIPTION:Un stage de peinture et pastel spécial Noël\, pour enfants et adultes\, animé par Mélanie Vomiero ! 🎨
+END:VEVENT
+BEGIN:VEVENT
+UID:22dae372482c1b11296e3c7586f94e24@poster.kultureouest.fr
+DTSTAMP:20261227T110000Z
+DTSTART;TZID=Europe/Paris:20261227T120000
+DTEND;TZID=Europe/Paris:20261227T123000
+SUMMARY:📣 Post réseaux : Film de Noël Santa & Cie — Royan
+DESCRIPTION:Catastrophe au pôle Nord : les 92 000 lutins du Père Noël sont malades ! 🎅
+END:VEVENT
+BEGIN:VEVENT
 UID:a9c513a45ab98ce170c70cd6f5f70009@poster.kultureouest.fr
 DTSTAMP:20261227T170000Z
 DTSTART;TZID=Europe/Paris:20261227T180000
@@ -1484,6 +1500,14 @@ DTSTART;TZID=Europe/Paris:20261231T180000
 DTEND;TZID=Europe/Paris:20261231T183000
 SUMMARY:📣 Post réseaux : Concert du Nouvel An à Bourcefranc-le-Chapus : harpe\, violon et flûte pour ouvrir 2027
 DESCRIPTION:Pour ouvrir l'année en musique\, le festival Entre Vents et Marais convie le public à un concert du Nouvel An tout en lég
+END:VEVENT
+BEGIN:VEVENT
+UID:9db6237e745d1d762f0475096814ed1b@poster.kultureouest.fr
+DTSTAMP:20270101T090000Z
+DTSTART;TZID=Europe/Paris:20270101T100000
+DTEND;TZID=Europe/Paris:20270101T103000
+SUMMARY:📣 Post réseaux : Reel Il y a 20 ans — Nouvel An 2007
+DESCRIPTION:Il y a 20 ans\, Nouvel An 2007 : 10 souvenirs d'ici et d'ailleurs 🎆👇
 END:VEVENT
 BEGIN:VEVENT
 UID:c70dea8de54460e4d7cde270a94b4e69@poster.kultureouest.fr
