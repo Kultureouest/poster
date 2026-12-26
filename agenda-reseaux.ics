@@ -22,14 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:62de4708e7db259ddbb20f18fc92563c@poster.kultureouest.fr
-DTSTAMP:20260927T050100Z
-DTSTART;TZID=Europe/Paris:20260927T070100
-DTEND;TZID=Europe/Paris:20260927T073100
-SUMMARY:✅ Publié : Village Rose d'Échillais : une journée solidaire pour Octobre Rose
-DESCRIPTION:Le 4 octobre\, Échillais se pare de rose pour soutenir la lutte contre le cancer du sein.
-END:VEVENT
-BEGIN:VEVENT
 UID:243d15484973fdc04323a2ea9e7887f5@poster.kultureouest.fr
 DTSTAMP:20260927T100700Z
 DTSTART;TZID=Europe/Paris:20260927T120700
