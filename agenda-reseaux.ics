@@ -1702,6 +1702,14 @@ SUMMARY:📣 Post réseaux : Nouvel An Fanfare 2027 à Rochefort : Vents Marine 
 DESCRIPTION:Le dimanche 17 janvier\, Rochefort démarre l'année en fanfare avec un double concert au Palais des Congrès.
 END:VEVENT
 BEGIN:VEVENT
+UID:5165b6bcb5d1c83881b051d1a92f7760@poster.kultureouest.fr
+DTSTAMP:20270120T110000Z
+DTSTART;TZID=Europe/Paris:20270120T120000
+DTEND;TZID=Europe/Paris:20270120T123000
+SUMMARY:📣 Post réseaux : Red Beans and Pepper Sauce en concert à Angoulins
+DESCRIPTION:Le blues rock enflammé de Red Beans and Pepper Sauce fait halte à Angoulins\, dans le cadre de sa tournée d'adieu.
+END:VEVENT
+BEGIN:VEVENT
 UID:26642dc87ee9b7dd7a27256015a507fd@poster.kultureouest.fr
 DTSTAMP:20270120T170000Z
 DTSTART;TZID=Europe/Paris:20270120T180000
