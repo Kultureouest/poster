@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Feu d'artifice du Nouvel An - Les Portes-en-Ré
 DESCRIPTION:Le marais communal des Portes-en-Ré s'embrase pour saluer l'arrivée de la nouvelle année !
 END:VEVENT
 BEGIN:VEVENT
+UID:7c1a5e030b30ef7aa134cd4b0d585e1a@poster.kultureouest.fr
+DTSTAMP:20261230T050000Z
+DTSTART;TZID=Europe/Paris:20261230T060000
+DTEND;TZID=Europe/Paris:20261230T063000
+SUMMARY:📣 Post réseaux : Loto Spécial Galette des Rois à Mireuil\, La Rochelle
+DESCRIPTION:Entre galette et cartons de loto\, le quartier de Mireuil s'apprête à vivre un après-midi gourmand placé sous le signe du
+END:VEVENT
+BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
 DTSTAMP:20261231T170000Z
 DTSTART;TZID=Europe/Paris:20261231T180000
