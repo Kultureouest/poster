@@ -1422,6 +1422,14 @@ SUMMARY:📣 Post réseaux : Stage Noël peinture-pastel — AP'ART\, Rochefort
 DESCRIPTION:Un stage de peinture et pastel spécial Noël\, pour enfants et adultes\, animé par Mélanie Vomiero ! 🎨
 END:VEVENT
 BEGIN:VEVENT
+UID:47f51b0bea3d0cf164af6ae917d46880@poster.kultureouest.fr
+DTSTAMP:20261227T100000Z
+DTSTART;TZID=Europe/Paris:20261227T110000
+DTEND;TZID=Europe/Paris:20261227T113000
+SUMMARY:📣 Post réseaux : « Passeuse d'Océans » : Isabelle Autissier s'expose au Musée Maritime de La Rochelle
+DESCRIPTION:Et si l'on partait à la rencontre des océans sans quitter La Rochelle ? Le Musée Maritime invite à un voyage au long cou
+END:VEVENT
+BEGIN:VEVENT
 UID:a7a770b115627c451f72048e110baf25@poster.kultureouest.fr
 DTSTAMP:20261227T110000Z
 DTSTART;TZID=Europe/Paris:20261227T120000
