@@ -3,7 +3,7 @@
 """Genere agenda-reseaux.ics a partir des jobs en attente (file/*.json),
 des jobs deja publies (done/*.json) et des publications externes
 programmees ailleurs (agenda/*.json). Stdlib seule."""
-import glob, json, datetime, hashlib
+import glob, json, datetime, hashlib, os, re
 
 # Historique des posts publies conserve dans le calendrier, en jours.
 # Au-dela, ils ne sont plus ecrits : evite un fichier qui grossit sans fin.
@@ -46,6 +46,7 @@ def lire(motif):
         except Exception:
             continue
         if d.get("publish_at") and d.get("title"):
+            d["_fichier"] = os.path.basename(p)
             out.append(d)
     return out
 
@@ -54,6 +55,29 @@ def cle(d):
     """UID stable : identique avant et apres publication, pour que le
     calendrier mette a jour l evenement au lieu d en creer un second."""
     return hashlib.md5((d["title"] + d["publish_at"]).encode()).hexdigest() + "@poster.kultureouest.fr"
+
+
+def horodatage(d, start):
+    """Date de derniere modification de l evenement, en UTC.
+
+    Elle est calculee a partir des donnees, jamais de l heure courante :
+    sinon le fichier changerait a chaque passage du robot, toutes les 15 min.
+    - En attente : l heure programmee (comportement d origine).
+    - Publie : l heure d archivage, en tete du nom de fichier dans done/
+      (AAAAMMJJ-HHMMSS, en UTC). Toujours posterieure a la version
+      "en attente", pour que les agendas prennent la mise a jour."""
+    prevu = start.astimezone(datetime.timezone.utc)
+    if not d["_publie"]:
+        return prevu
+    mini = prevu + datetime.timedelta(minutes=1)
+    m = re.match(r"(\d{8}-\d{6})_", d.get("_fichier", ""))
+    if m:
+        try:
+            archive = datetime.datetime.strptime(m.group(1), "%Y%m%d-%H%M%S")
+            return max(mini, archive.replace(tzinfo=datetime.timezone.utc))
+        except ValueError:
+            pass
+    return mini
 
 
 def main():
@@ -103,13 +127,17 @@ def main():
     for uid, d in jobs:
         start = datetime.datetime.fromisoformat(d["publish_at"])
         end = start + datetime.timedelta(minutes=30)
-        stamp = start.astimezone(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        stamp = horodatage(d, start).strftime("%Y%m%dT%H%M%SZ")
         first = (d.get("jetpack_message", "").split("\n", 1)[0])[:120]
         prefixe = "\u2705 Publi\u00e9 : " if d["_publie"] else "\U0001F4E3 Post r\u00e9seaux : "
         ve.append("\r\n".join([
             "BEGIN:VEVENT",
             "UID:" + uid,
             "DTSTAMP:" + stamp,
+            "LAST-MODIFIED:" + stamp,
+            # Numero de version : 0 en attente, 1 une fois publie. Sans lui,
+            # Google Agenda semble ignorer le passage a "Publie".
+            "SEQUENCE:" + ("1" if d["_publie"] else "0"),
             "DTSTART;TZID=Europe/Paris:" + start.strftime("%Y%m%dT%H%M%S"),
             "DTEND;TZID=Europe/Paris:" + end.strftime("%Y%m%dT%H%M%S"),
             "SUMMARY:" + prefixe + esc(d["title"]),
