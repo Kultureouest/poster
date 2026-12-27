@@ -1734,6 +1734,14 @@ SUMMARY:📣 Post réseaux : Dromensa – Danse\, conte & chant à Marennes
 DESCRIPTION:À Marennes\, un spectacle gratuit retrace mille ans de route tzigane en danse\, conte et chant.
 END:VEVENT
 BEGIN:VEVENT
+UID:97c7a9971dd0e0f2e999ca0ec13d12c9@poster.kultureouest.fr
+DTSTAMP:20270120T050000Z
+DTSTART;TZID=Europe/Paris:20270120T060000
+DTEND;TZID=Europe/Paris:20270120T063000
+SUMMARY:📣 Post réseaux : Jazz au Palais : HiMA improvise en direct à Royan
+DESCRIPTION:Vendredi soir à Royan\, un piano et une batterie s'apprêtent à inventer leur concert en direct\, sans filet.
+END:VEVENT
+BEGIN:VEVENT
 UID:5165b6bcb5d1c83881b051d1a92f7760@poster.kultureouest.fr
 DTSTAMP:20270120T110000Z
 DTSTART;TZID=Europe/Paris:20270120T120000
