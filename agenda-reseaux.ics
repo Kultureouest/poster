@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Exposition "Écoute les oiseaux" à la médiathèqu
 DESCRIPTION:Et si on apprenait à reconnaître le chant des mésanges et des rouges-gorges du jardin ? La médiathèque de Marennes-Hiers
 END:VEVENT
 BEGIN:VEVENT
+UID:7bdab1ac479c0bc3df02a5ab95db55fc@poster.kultureouest.fr
+DTSTAMP:20261229T050000Z
+DTSTART;TZID=Europe/Paris:20261229T060000
+DTEND;TZID=Europe/Paris:20261229T063000
+SUMMARY:📣 Post réseaux : Jeux d'enquête à Médis - Génération Jeux Royan
+DESCRIPTION:Et si résoudre une énigme devenait le meilleur moyen de terminer l'année autrement ? À Médis\, une soirée entière est con
+END:VEVENT
+BEGIN:VEVENT
 UID:5a80efe815c7f54e3455930b0478dbdc@poster.kultureouest.fr
 DTSTAMP:20261229T110000Z
 DTSTART;TZID=Europe/Paris:20261229T120000
