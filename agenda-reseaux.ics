@@ -1518,6 +1518,14 @@ SUMMARY:📣 Post réseaux : Feu d'artifice du Réveillon à Arvert
 DESCRIPTION:À Arvert\, le ciel s'illumine pour clôturer l'année en beauté.
 END:VEVENT
 BEGIN:VEVENT
+UID:1c0b0a447db3087f5175e2299e9463ad@poster.kultureouest.fr
+DTSTAMP:20261230T170000Z
+DTSTART;TZID=Europe/Paris:20261230T180000
+DTEND;TZID=Europe/Paris:20261230T183000
+SUMMARY:📣 Post réseaux : Reel Corderie Royale — atelier du commettage
+DESCRIPTION:Le 31 décembre\, devenez cordier d'un jour à la Corderie Royale ! 🪢
+END:VEVENT
+BEGIN:VEVENT
 UID:2bb397c2ac7ab5f21c3d5901525de59f@poster.kultureouest.fr
 DTSTAMP:20261231T052800Z
 DTSTART;TZID=Europe/Paris:20261231T062800
