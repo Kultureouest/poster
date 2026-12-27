@@ -1518,6 +1518,14 @@ SUMMARY:📣 Post réseaux : Feu d'artifice du Réveillon à Arvert
 DESCRIPTION:À Arvert\, le ciel s'illumine pour clôturer l'année en beauté.
 END:VEVENT
 BEGIN:VEVENT
+UID:2bb397c2ac7ab5f21c3d5901525de59f@poster.kultureouest.fr
+DTSTAMP:20261231T052800Z
+DTSTART;TZID=Europe/Paris:20261231T062800
+DTEND;TZID=Europe/Paris:20261231T065800
+SUMMARY:📣 Post réseaux : Premier bain de l'année 2027 à La Couarde-sur-Mer
+DESCRIPTION:Pour démarrer 2027 dans la bonne humeur\, rendez-vous sur la plage du Peu Ragot à La Couarde-sur-Mer pour le traditionnel
+END:VEVENT
+BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
 DTSTAMP:20261231T170000Z
 DTSTART;TZID=Europe/Paris:20261231T180000
