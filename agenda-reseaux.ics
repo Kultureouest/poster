@@ -1542,6 +1542,14 @@ SUMMARY:📣 Post réseaux : Concert du Nouvel An à Bourcefranc-le-Chapus : har
 DESCRIPTION:Pour ouvrir l'année en musique\, le festival Entre Vents et Marais convie le public à un concert du Nouvel An tout en lég
 END:VEVENT
 BEGIN:VEVENT
+UID:327291e3767518a2807f916540ea32cd@poster.kultureouest.fr
+DTSTAMP:20261231T225900Z
+DTSTART;TZID=Europe/Paris:20261231T235900
+DTEND;TZID=Europe/Paris:20270101T002900
+SUMMARY:📣 Post réseaux : Bonne année 2027 — Kulture Ouest
+DESCRIPTION:Bonne année 2027 ! 🎆
+END:VEVENT
+BEGIN:VEVENT
 UID:9db6237e745d1d762f0475096814ed1b@poster.kultureouest.fr
 DTSTAMP:20270101T090000Z
 DTSTART;TZID=Europe/Paris:20270101T100000
