@@ -1470,6 +1470,14 @@ SUMMARY:📣 Post réseaux : Exposition "Écoute les oiseaux" à la médiathèqu
 DESCRIPTION:Et si on apprenait à reconnaître le chant des mésanges et des rouges-gorges du jardin ? La médiathèque de Marennes-Hiers
 END:VEVENT
 BEGIN:VEVENT
+UID:5a80efe815c7f54e3455930b0478dbdc@poster.kultureouest.fr
+DTSTAMP:20261229T110000Z
+DTSTART;TZID=Europe/Paris:20261229T120000
+DTEND;TZID=Europe/Paris:20261229T123000
+SUMMARY:📣 Post réseaux : Visite guidée de l'église et du bourg de Saint-Georges-d'Oléron
+DESCRIPTION:Pousser la porte de l'église de Saint-Georges\, c'est entrouvrir deux heures d'histoire locale à ciel ouvert.
+END:VEVENT
+BEGIN:VEVENT
 UID:b406e6ad3a82c9c43e7ee5c6322c6a0e@poster.kultureouest.fr
 DTSTAMP:20261229T170000Z
 DTSTART;TZID=Europe/Paris:20261229T180000
