@@ -1782,6 +1782,14 @@ SUMMARY:📣 Post réseaux : The King's Singers en concert à La Coursive\, La R
 DESCRIPTION:The King's Singers posent leurs valises à La Coursive pour un rendez-vous rare.
 END:VEVENT
 BEGIN:VEVENT
+UID:6149949cc1fdaeab7ea567d759636f66@poster.kultureouest.fr
+DTSTAMP:20270127T170000Z
+DTSTART;TZID=Europe/Paris:20270127T180000
+DTEND;TZID=Europe/Paris:20270127T183000
+SUMMARY:📣 Post réseaux : Les iNOUïS 2027 du Printemps de Bourges à La Rochelle
+DESCRIPTION:La Sirène se transforme en vitrine des talents de demain pour une soirée consacrée aux iNOUïS du Printemps de Bourges\, t
+END:VEVENT
+BEGIN:VEVENT
 UID:82cc3d9a8df89a407fbad45ecf468693@poster.kultureouest.fr
 DTSTAMP:20270128T110000Z
 DTSTART;TZID=Europe/Paris:20270128T120000
