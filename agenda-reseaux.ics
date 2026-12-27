@@ -1462,6 +1462,14 @@ SUMMARY:📣 Post réseaux : Puces des couturières — L'Houmeau
 DESCRIPTION:Il y a des rendez-vous qu'on ne manque pas quand on aime coudre\, tricoter ou chiner de belles matières. 🧵
 END:VEVENT
 BEGIN:VEVENT
+UID:ba251562a5ef74ebc449f2ab0fd49755@poster.kultureouest.fr
+DTSTAMP:20261228T102800Z
+DTSTART;TZID=Europe/Paris:20261228T112800
+DTEND;TZID=Europe/Paris:20261228T115800
+SUMMARY:📣 Post réseaux : Atelier Insulaires au Muséum de La Rochelle : un voyage parmi les îles pour les enfants
+DESCRIPTION:Et si\, le temps d'une matinée\, les enfants embarquaient pour un tour du monde insulaire au Muséum d'Histoire naturelle d
+END:VEVENT
+BEGIN:VEVENT
 UID:73596a7f3bd288386ce87099ad379479@poster.kultureouest.fr
 DTSTAMP:20261228T170000Z
 DTSTART;TZID=Europe/Paris:20261228T180000
