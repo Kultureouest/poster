@@ -1574,6 +1574,14 @@ SUMMARY:📣 Post réseaux : Comptage hivernal des Oiseaux des jardins — LPO
 DESCRIPTION:Et si\, un week-end de janvier\, on comptait les oiseaux de son jardin ? 🐦❄️
 END:VEVENT
 BEGIN:VEVENT
+UID:886edf196257cd6d07d1588cdc589d94@poster.kultureouest.fr
+DTSTAMP:20270106T110000Z
+DTSTART;TZID=Europe/Paris:20270106T120000
+DTEND;TZID=Europe/Paris:20270106T123000
+SUMMARY:📣 Post réseaux : Concours de belote à Pont-l'Abbé-d'Arnoult : cartes et convivialité
+DESCRIPTION:Les amateurs de belote ont rendez-vous à Pont-l'Abbé-d'Arnoult pour un après-midi de cartes et de bonne humeur.
+END:VEVENT
+BEGIN:VEVENT
 UID:fcaacfd2648b3e567735e14fb85a07f3@poster.kultureouest.fr
 DTSTAMP:20270106T170000Z
 DTSTART;TZID=Europe/Paris:20270106T180000
