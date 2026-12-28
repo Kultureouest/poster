@@ -2272,6 +2272,16 @@ SUMMARY:📣 Post réseaux : The King's Singers en concert à La Coursive\, La R
 DESCRIPTION:The King's Singers posent leurs valises à La Coursive pour un rendez-vous rare.
 END:VEVENT
 BEGIN:VEVENT
+UID:5c7c37fa1011b0503a8afafacc171200@poster.kultureouest.fr
+DTSTAMP:20270126T170000Z
+LAST-MODIFIED:20270126T170000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270126T180000
+DTEND;TZID=Europe/Paris:20270126T183000
+SUMMARY:📣 Post réseaux : Jeremy Dutcher en concert à Surgères : Motewolonuwok
+DESCRIPTION:Un ténor deux fois couronné du prix Polaris pose ses valises à Surgères !
+END:VEVENT
+BEGIN:VEVENT
 UID:6149949cc1fdaeab7ea567d759636f66@poster.kultureouest.fr
 DTSTAMP:20270127T170000Z
 LAST-MODIFIED:20270127T170000Z
