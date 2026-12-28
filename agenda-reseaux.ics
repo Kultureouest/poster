@@ -1803,12 +1803,12 @@ DESCRIPTION:Il y a des rendez-vous qu'on ne manque pas quand on aime coudre\, tr
 END:VEVENT
 BEGIN:VEVENT
 UID:ba251562a5ef74ebc449f2ab0fd49755@poster.kultureouest.fr
-DTSTAMP:20261228T102800Z
-LAST-MODIFIED:20261228T102800Z
-SEQUENCE:0
+DTSTAMP:20261228T103103Z
+LAST-MODIFIED:20261228T103103Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261228T112800
 DTEND;TZID=Europe/Paris:20261228T115800
-SUMMARY:📣 Post réseaux : Atelier Insulaires au Muséum de La Rochelle : un voyage parmi les îles pour les enfants
+SUMMARY:✅ Publié : Atelier Insulaires au Muséum de La Rochelle : un voyage parmi les îles pour les enfants
 DESCRIPTION:Et si\, le temps d'une matinée\, les enfants embarquaient pour un tour du monde insulaire au Muséum d'Histoire naturelle d
 END:VEVENT
 BEGIN:VEVENT
