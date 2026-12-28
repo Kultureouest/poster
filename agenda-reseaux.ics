@@ -2292,6 +2292,16 @@ SUMMARY:📣 Post réseaux : Les iNOUïS 2027 du Printemps de Bourges à La Roch
 DESCRIPTION:La Sirène se transforme en vitrine des talents de demain pour une soirée consacrée aux iNOUïS du Printemps de Bourges\, t
 END:VEVENT
 BEGIN:VEVENT
+UID:a3e23b33a8e5d6b65448a526d0bb7ce6@poster.kultureouest.fr
+DTSTAMP:20270128T050000Z
+LAST-MODIFIED:20270128T050000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270128T060000
+DTEND;TZID=Europe/Paris:20270128T063000
+SUMMARY:📣 Post réseaux : Cosmic Trip Tour : Powersolo + Weird Omen à La Rochelle
+DESCRIPTION:Le Cosmic Trip Tour fait escale à La Rochelle pour une soirée garage rock électrique et sans filtre.
+END:VEVENT
+BEGIN:VEVENT
 UID:82cc3d9a8df89a407fbad45ecf468693@poster.kultureouest.fr
 DTSTAMP:20270128T110000Z
 LAST-MODIFIED:20270128T110000Z
