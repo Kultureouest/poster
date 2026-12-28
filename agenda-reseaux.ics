@@ -1803,12 +1803,12 @@ DESCRIPTION:Et si\, le temps d'une matinée\, les enfants embarquaient pour un t
 END:VEVENT
 BEGIN:VEVENT
 UID:73596a7f3bd288386ce87099ad379479@poster.kultureouest.fr
-DTSTAMP:20261228T170000Z
-LAST-MODIFIED:20261228T170000Z
-SEQUENCE:0
+DTSTAMP:20261228T170121Z
+LAST-MODIFIED:20261228T170121Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261228T180000
 DTEND;TZID=Europe/Paris:20261228T183000
-SUMMARY:📣 Post réseaux : Exposition "Écoute les oiseaux" à la médiathèque de Marennes
+SUMMARY:✅ Publié : Exposition "Écoute les oiseaux" à la médiathèque de Marennes
 DESCRIPTION:Et si on apprenait à reconnaître le chant des mésanges et des rouges-gorges du jardin ? La médiathèque de Marennes-Hiers
 END:VEVENT
 BEGIN:VEVENT
