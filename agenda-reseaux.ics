@@ -2172,6 +2172,16 @@ SUMMARY:📣 Post réseaux : The Festivol : la comédie de Lid'On s'éveille à 
 DESCRIPTION:L'année 2027 démarre sous le signe du rire à Cozes\, avec l'arrivée de la troupe Lid'On s'éveille au Logis de Sorlut !
 END:VEVENT
 BEGIN:VEVENT
+UID:6d59c6446d7696484eb8aa2e88b389ad@poster.kultureouest.fr
+DTSTAMP:20270115T050000Z
+LAST-MODIFIED:20270115T050000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270115T060000
+DTEND;TZID=Europe/Paris:20270115T063000
+SUMMARY:📣 Post réseaux : Thé dansant à Cozes : un après-midi festif le 17 janvier 2027
+DESCRIPTION:Et si janvier se dansait plutôt que se subissait ? Cozes convie petits et grands à un bel après-midi dansant à la salle 
+END:VEVENT
+BEGIN:VEVENT
 UID:b8816baea69998a8f623233307f3537e@poster.kultureouest.fr
 DTSTAMP:20270115T110000Z
 LAST-MODIFIED:20270115T110000Z
