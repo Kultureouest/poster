@@ -22,16 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8d96be74a6871b0f5faf0805a8502fd4@poster.kultureouest.fr
-DTSTAMP:20260930T103047Z
-LAST-MODIFIED:20260930T103047Z
-SEQUENCE:1
-DTSTART;TZID=Europe/Paris:20260930T121800
-DTEND;TZID=Europe/Paris:20260930T124800
-SUMMARY:✅ Publié : Le Guerrier & La Rose : un conte touareg à La Rochelle
-DESCRIPTION:Un conte du désert\, une histoire d'amour interdite\, une voix qui fait vivre le Sahara sur scène : voilà ce qui attend le
-END:VEVENT
-BEGIN:VEVENT
 UID:a978332303e4311aa263dba7065de21a@poster.kultureouest.fr
 DTSTAMP:20260930T153059Z
 LAST-MODIFIED:20260930T153059Z
