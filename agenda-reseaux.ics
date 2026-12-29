@@ -1813,12 +1813,12 @@ DESCRIPTION:Pousser la porte de l'église de Saint-Georges\, c'est entrouvrir de
 END:VEVENT
 BEGIN:VEVENT
 UID:b406e6ad3a82c9c43e7ee5c6322c6a0e@poster.kultureouest.fr
-DTSTAMP:20261229T170000Z
-LAST-MODIFIED:20261229T170000Z
-SEQUENCE:0
+DTSTAMP:20261229T170116Z
+LAST-MODIFIED:20261229T170116Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261229T180000
 DTEND;TZID=Europe/Paris:20261229T183000
-SUMMARY:📣 Post réseaux : Feu d'artifice du Nouvel An - Les Portes-en-Ré
+SUMMARY:✅ Publié : Feu d'artifice du Nouvel An - Les Portes-en-Ré
 DESCRIPTION:Le marais communal des Portes-en-Ré s'embrase pour saluer l'arrivée de la nouvelle année !
 END:VEVENT
 BEGIN:VEVENT
