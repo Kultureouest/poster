@@ -1763,12 +1763,12 @@ DESCRIPTION:Envie de découvrir un sport qui monte pendant les vacances de Noël
 END:VEVENT
 BEGIN:VEVENT
 UID:617d824364a2bb11b118efa51ddaec6d@poster.kultureouest.fr
-DTSTAMP:20261228T050000Z
-LAST-MODIFIED:20261228T050000Z
-SEQUENCE:0
+DTSTAMP:20261228T050100Z
+LAST-MODIFIED:20261228T050100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261228T060000
 DTEND;TZID=Europe/Paris:20261228T063000
-SUMMARY:📣 Post réseaux : Puces des couturières — L'Houmeau
+SUMMARY:✅ Publié : Puces des couturières — L'Houmeau
 DESCRIPTION:Il y a des rendez-vous qu'on ne manque pas quand on aime coudre\, tricoter ou chiner de belles matières. 🧵
 END:VEVENT
 BEGIN:VEVENT
