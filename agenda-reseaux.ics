@@ -1813,12 +1813,12 @@ DESCRIPTION:Et si on apprenait à reconnaître le chant des mésanges et des rou
 END:VEVENT
 BEGIN:VEVENT
 UID:7bdab1ac479c0bc3df02a5ab95db55fc@poster.kultureouest.fr
-DTSTAMP:20261229T050000Z
-LAST-MODIFIED:20261229T050000Z
-SEQUENCE:0
+DTSTAMP:20261229T050111Z
+LAST-MODIFIED:20261229T050111Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261229T060000
 DTEND;TZID=Europe/Paris:20261229T063000
-SUMMARY:📣 Post réseaux : Jeux d'enquête à Médis - Génération Jeux Royan
+SUMMARY:✅ Publié : Jeux d'enquête à Médis - Génération Jeux Royan
 DESCRIPTION:Et si résoudre une énigme devenait le meilleur moyen de terminer l'année autrement ? À Médis\, une soirée entière est con
 END:VEVENT
 BEGIN:VEVENT
