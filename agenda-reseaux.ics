@@ -1813,12 +1813,12 @@ DESCRIPTION:Et si résoudre une énigme devenait le meilleur moyen de terminer l
 END:VEVENT
 BEGIN:VEVENT
 UID:5a80efe815c7f54e3455930b0478dbdc@poster.kultureouest.fr
-DTSTAMP:20261229T110000Z
-LAST-MODIFIED:20261229T110000Z
-SEQUENCE:0
+DTSTAMP:20261229T110116Z
+LAST-MODIFIED:20261229T110116Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261229T120000
 DTEND;TZID=Europe/Paris:20261229T123000
-SUMMARY:📣 Post réseaux : Visite guidée de l'église et du bourg de Saint-Georges-d'Oléron
+SUMMARY:✅ Publié : Visite guidée de l'église et du bourg de Saint-Georges-d'Oléron
 DESCRIPTION:Pousser la porte de l'église de Saint-Georges\, c'est entrouvrir deux heures d'histoire locale à ciel ouvert.
 END:VEVENT
 BEGIN:VEVENT
