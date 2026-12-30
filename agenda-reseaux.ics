@@ -1872,6 +1872,16 @@ SUMMARY:📣 Post réseaux : Brocante de l'Arsenal : un nouveau rendez-vous mens
 DESCRIPTION:Un nouveau rendez-vous chiné à souhait vient d'éclore sur les quais de Rochefort.
 END:VEVENT
 BEGIN:VEVENT
+UID:b0bcb9fbb086f497cbe55b36439135ea@poster.kultureouest.fr
+DTSTAMP:20270102T110000Z
+LAST-MODIFIED:20270102T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270102T120000
+DTEND;TZID=Europe/Paris:20270102T123000
+SUMMARY:📣 Post réseaux : Plantations de haies LPO — chantiers participatifs
+DESCRIPTION:Plantations de haies LPO : 4 chantiers participatifs en janvier et février 2027
+END:VEVENT
+BEGIN:VEVENT
 UID:87eb02f40b399128001fa8f1761d0c47@poster.kultureouest.fr
 DTSTAMP:20270104T170000Z
 LAST-MODIFIED:20270104T170000Z
