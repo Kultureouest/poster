@@ -1902,6 +1902,16 @@ SUMMARY:📣 Post réseaux : Nouvel An Fanfare à Rochefort : un concert pour d�
 DESCRIPTION:Rochefort démarre 2027 en musique\, avec un après-midi placé sous le signe du souffle et des cuivres au Palais des Congrè
 END:VEVENT
 BEGIN:VEVENT
+UID:ae0987c832c834bf79c72617c458873e@poster.kultureouest.fr
+DTSTAMP:20270105T110000Z
+LAST-MODIFIED:20270105T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270105T120000
+DTEND;TZID=Europe/Paris:20270105T123000
+SUMMARY:📣 Post réseaux : Troc Livres à Saint-Hippolyte
+DESCRIPTION:Troc Livres avec Tri'N'Troc\, sous les halles de Saint-Hippolyte (samedi 9 janvier 2027\, 10h à 12h\, libre\, simple et grat
+END:VEVENT
+BEGIN:VEVENT
 UID:78ca7f88ed5d4ff59488d8b21b59214a@poster.kultureouest.fr
 DTSTAMP:20270106T050000Z
 LAST-MODIFIED:20270106T050000Z
