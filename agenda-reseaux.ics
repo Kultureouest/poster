@@ -1813,12 +1813,12 @@ DESCRIPTION:Entre galette et cartons de loto\, le quartier de Mireuil s'apprête
 END:VEVENT
 BEGIN:VEVENT
 UID:140141770dac48bf78847b86b2d78cce@poster.kultureouest.fr
-DTSTAMP:20261230T110000Z
-LAST-MODIFIED:20261230T110000Z
-SEQUENCE:0
+DTSTAMP:20261230T110112Z
+LAST-MODIFIED:20261230T110112Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261230T120000
 DTEND;TZID=Europe/Paris:20261230T123000
-SUMMARY:📣 Post réseaux : Feu d'artifice du Réveillon à Arvert
+SUMMARY:✅ Publié : Feu d'artifice du Réveillon à Arvert
 DESCRIPTION:À Arvert\, le ciel s'illumine pour clôturer l'année en beauté.
 END:VEVENT
 BEGIN:VEVENT
