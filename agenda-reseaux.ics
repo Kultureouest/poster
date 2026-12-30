@@ -1813,12 +1813,12 @@ DESCRIPTION:Le marais communal des Portes-en-Ré s'embrase pour saluer l'arrivé
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1a5e030b30ef7aa134cd4b0d585e1a@poster.kultureouest.fr
-DTSTAMP:20261230T050000Z
-LAST-MODIFIED:20261230T050000Z
-SEQUENCE:0
+DTSTAMP:20261230T050109Z
+LAST-MODIFIED:20261230T050109Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261230T060000
 DTEND;TZID=Europe/Paris:20261230T063000
-SUMMARY:📣 Post réseaux : Loto Spécial Galette des Rois à Mireuil\, La Rochelle
+SUMMARY:✅ Publié : Loto Spécial Galette des Rois à Mireuil\, La Rochelle
 DESCRIPTION:Entre galette et cartons de loto\, le quartier de Mireuil s'apprête à vivre un après-midi gourmand placé sous le signe du
 END:VEVENT
 BEGIN:VEVENT
