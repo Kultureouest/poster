@@ -2002,6 +2002,16 @@ SUMMARY:📣 Post réseaux : Vide-grenier de l'association Défi pour Elles à D
 DESCRIPTION:Envie de bien démarrer 2027 en chinant de bonnes affaires ou en vidant vos placards ? Rendez-vous à Dolus-d'Oléron pour 
 END:VEVENT
 BEGIN:VEVENT
+UID:d26b7bcc665b0db64a32a40608e55fc6@poster.kultureouest.fr
+DTSTAMP:20270109T110000Z
+LAST-MODIFIED:20270109T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270109T120000
+DTEND;TZID=Europe/Paris:20270109T123000
+SUMMARY:📣 Post réseaux : Après-midi jeux de société à Nieul-sur-Mer
+DESCRIPTION:Après-midi jeux de société intergénérationnel\, Espace Michel Crépeau\, Nieul-sur-Mer (samedi 16 janvier 2027\, 15h à 20h\, 
+END:VEVENT
+BEGIN:VEVENT
 UID:3c612d0078c7ef2a828a47089816d4d2@poster.kultureouest.fr
 DTSTAMP:20270109T163000Z
 LAST-MODIFIED:20270109T163000Z
