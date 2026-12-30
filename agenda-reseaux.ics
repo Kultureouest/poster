@@ -22,16 +22,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2b82eac7a440f5ae283eab588662145d@poster.kultureouest.fr
-DTSTAMP:20261001T040106Z
-LAST-MODIFIED:20261001T040106Z
-SEQUENCE:1
-DTSTART;TZID=Europe/Paris:20261001T060000
-DTEND;TZID=Europe/Paris:20261001T063000
-SUMMARY:✅ Publié : Marché de créateurs Saintes 2026 : spécial Octobre Rose à l'Abbaye aux Dames
-DESCRIPTION:Samedi 24 octobre\, l'Abbaye aux Dames de Saintes se pare de rose le temps d'une journée pour accueillir un marché de cré
-END:VEVENT
-BEGIN:VEVENT
 UID:18fdd504aa4ed92a3c1f396ac2515d9e@poster.kultureouest.fr
 DTSTAMP:20261001T103131Z
 LAST-MODIFIED:20261001T103131Z
