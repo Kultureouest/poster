@@ -1912,6 +1912,16 @@ SUMMARY:📣 Post réseaux : Troc Livres à Saint-Hippolyte
 DESCRIPTION:Troc Livres avec Tri'N'Troc\, sous les halles de Saint-Hippolyte (samedi 9 janvier 2027\, 10h à 12h\, libre\, simple et grat
 END:VEVENT
 BEGIN:VEVENT
+UID:53412b55e2002040dd8d6d002dbb536e@poster.kultureouest.fr
+DTSTAMP:20270105T170000Z
+LAST-MODIFIED:20270105T170000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270105T180000
+DTEND;TZID=Europe/Paris:20270105T183000
+SUMMARY:📣 Post réseaux : Loto à Soubise
+DESCRIPTION:Loto à Soubise\, Salle des fêtes (samedi 9 janvier 2027\, portes 19h\, jeux 20h30\, plus de 3500 € de lots)
+END:VEVENT
+BEGIN:VEVENT
 UID:78ca7f88ed5d4ff59488d8b21b59214a@poster.kultureouest.fr
 DTSTAMP:20270106T050000Z
 LAST-MODIFIED:20270106T050000Z
