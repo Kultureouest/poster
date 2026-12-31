@@ -2242,6 +2242,16 @@ SUMMARY:📣 Post réseaux : Super Loto de l'APE à Moëze : une soirée convivi
 DESCRIPTION:À Moëze\, les amateurs de loto ont rendez-vous pour une soirée pleine de suspense et de jolis lots à décrocher.
 END:VEVENT
 BEGIN:VEVENT
+UID:a6c078ed1aff5313f85ac5352df3417e@poster.kultureouest.fr
+DTSTAMP:20270121T110000Z
+LAST-MODIFIED:20270121T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270121T120000
+DTEND;TZID=Europe/Paris:20270121T123000
+SUMMARY:📣 Post réseaux : L'art de la maladresse d'Anaïs Petit à Saint-Xandre
+DESCRIPTION:L'art de la maladresse\, one-woman-show d'Anaïs Petit à Saint-Xandre (vendredi 22 janvier 2027\, 20h30 à 22h\, salle L'Agor
+END:VEVENT
+BEGIN:VEVENT
 UID:6db4c1760d56ae011332364f880d217f@poster.kultureouest.fr
 DTSTAMP:20270121T170000Z
 LAST-MODIFIED:20270121T170000Z
