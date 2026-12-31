@@ -1813,12 +1813,12 @@ DESCRIPTION:À Arvert\, le ciel s'illumine pour clôturer l'année en beauté.
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb397c2ac7ab5f21c3d5901525de59f@poster.kultureouest.fr
-DTSTAMP:20261231T052800Z
-LAST-MODIFIED:20261231T052800Z
-SEQUENCE:0
+DTSTAMP:20261231T053103Z
+LAST-MODIFIED:20261231T053103Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261231T062800
 DTEND;TZID=Europe/Paris:20261231T065800
-SUMMARY:📣 Post réseaux : Premier bain de l'année 2027 à La Couarde-sur-Mer
+SUMMARY:✅ Publié : Premier bain de l'année 2027 à La Couarde-sur-Mer
 DESCRIPTION:Pour démarrer 2027 dans la bonne humeur\, rendez-vous sur la plage du Peu Ragot à La Couarde-sur-Mer pour le traditionnel
 END:VEVENT
 BEGIN:VEVENT
