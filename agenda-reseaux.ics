@@ -2172,6 +2172,16 @@ SUMMARY:📣 Post réseaux : La Villa Château-d'Oléron 2027
 DESCRIPTION:En 1900\, l'arrivée du chemin de fer bouleverse les habitudes sur l'île d'Oléron : « La Villa » raconte avec malice cette
 END:VEVENT
 BEGIN:VEVENT
+UID:53436d67381de24570d5b4f2516f9043@poster.kultureouest.fr
+DTSTAMP:20270115T110000Z
+LAST-MODIFIED:20270115T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270115T120000
+DTEND;TZID=Europe/Paris:20270115T123000
+SUMMARY:📣 Post réseaux : Z'avez pas vu Mirza ? à Soubise
+DESCRIPTION:Z'avez pas vu Mirza ?\, comédie des Zap Arts T' à Soubise (samedi 16 janvier 2027\, 20h30\, salle des fêtes)
+END:VEVENT
+BEGIN:VEVENT
 UID:46ea4f1378e12292065484bf0c361b01@poster.kultureouest.fr
 DTSTAMP:20270115T170000Z
 LAST-MODIFIED:20270115T170000Z
