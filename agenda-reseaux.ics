@@ -2302,6 +2302,16 @@ SUMMARY:📣 Post réseaux : Grande Soirée Rockabilly à Aytré : stage\, conce
 DESCRIPTION:Aytré s'apprête à vivre une nuit rock et swing inoubliable avec la Grande Soirée Rockabilly\, organisée au Taquet.
 END:VEVENT
 BEGIN:VEVENT
+UID:778c1abd437356c980379c154624cbde@poster.kultureouest.fr
+DTSTAMP:20270129T110000Z
+LAST-MODIFIED:20270129T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270129T120000
+DTEND;TZID=Europe/Paris:20270129T123000
+SUMMARY:📣 Post réseaux : Winter Skate Session à Rochefort
+DESCRIPTION:Winter Skate Session\, Gymnase de la Vieille Forme\, Rochefort (dimanche 31 janvier 2027\, 13h à 18h)
+END:VEVENT
+BEGIN:VEVENT
 UID:626b7e92d685add84565cfffb95b331d@poster.kultureouest.fr
 DTSTAMP:20270219T170000Z
 LAST-MODIFIED:20270219T170000Z
