@@ -1882,6 +1882,16 @@ SUMMARY:📣 Post réseaux : Plantations de haies LPO — chantiers participatif
 DESCRIPTION:Plantations de haies LPO : 4 chantiers participatifs en janvier et février 2027
 END:VEVENT
 BEGIN:VEVENT
+UID:9e571b28cde2f5c4c7b85adc6cdfddf5@poster.kultureouest.fr
+DTSTAMP:20270102T170000Z
+LAST-MODIFIED:20270102T170000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270102T180000
+DTEND;TZID=Europe/Paris:20270102T183000
+SUMMARY:📣 Post réseaux : Vide ta chambre « Bourse à l'enfance » à Soubise
+DESCRIPTION:Vide ta chambre « Bourse à l'enfance » à Soubise (dimanche 10 janvier 2027\, 9h à 18h\, salle des fêtes\, APE Soubise)
+END:VEVENT
+BEGIN:VEVENT
 UID:87eb02f40b399128001fa8f1761d0c47@poster.kultureouest.fr
 DTSTAMP:20270104T170000Z
 LAST-MODIFIED:20270104T170000Z
