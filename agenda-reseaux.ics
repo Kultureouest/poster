@@ -1813,12 +1813,12 @@ DESCRIPTION:Pour démarrer 2027 dans la bonne humeur\, rendez-vous sur la plage 
 END:VEVENT
 BEGIN:VEVENT
 UID:6002c92f019ea08ab2196f9db50594d4@poster.kultureouest.fr
-DTSTAMP:20261231T170000Z
-LAST-MODIFIED:20261231T170000Z
-SEQUENCE:0
+DTSTAMP:20261231T170106Z
+LAST-MODIFIED:20261231T170106Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20261231T180000
 DTEND;TZID=Europe/Paris:20261231T183000
-SUMMARY:📣 Post réseaux : Concert du Nouvel An à Bourcefranc-le-Chapus : harpe\, violon et flûte pour ouvrir 2027
+SUMMARY:✅ Publié : Concert du Nouvel An à Bourcefranc-le-Chapus : harpe\, violon et flûte pour ouvrir 2027
 DESCRIPTION:Pour ouvrir l'année en musique\, le festival Entre Vents et Marais convie le public à un concert du Nouvel An tout en lég
 END:VEVENT
 BEGIN:VEVENT
