@@ -2242,6 +2242,16 @@ SUMMARY:📣 Post réseaux : Les Innocents et Bonbon Vodou en concert à Matha
 DESCRIPTION:À Matha\, la salle des fêtes vibre pour clôturer un week-end musical placé sous le signe de la pop et des sonorités métis
 END:VEVENT
 BEGIN:VEVENT
+UID:d4d6a4b5be39ea6818ec1150a60cf389@poster.kultureouest.fr
+DTSTAMP:20270122T110000Z
+LAST-MODIFIED:20270122T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270122T120000
+DTEND;TZID=Europe/Paris:20270122T123000
+SUMMARY:📣 Post réseaux : Nettoyage du littoral à Port-des-Barques
+DESCRIPTION:Nettoyage du littoral à Port-des-Barques (dimanche 24 janvier 2027\, 14h\, RDV rue de Montportail Nord)
+END:VEVENT
+BEGIN:VEVENT
 UID:1c3408c5222177c1f763a6e4812a6c73@poster.kultureouest.fr
 DTSTAMP:20270122T170000Z
 LAST-MODIFIED:20270122T170000Z
