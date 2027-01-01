@@ -2032,6 +2032,16 @@ SUMMARY:📣 Post réseaux : Tekno Party - Les Oiseaux de Nuit à La Bigaille
 DESCRIPTION:Le temps d'une nuit\, Marennes vibre au rythme de l'électro intimiste et conviviale.
 END:VEVENT
 BEGIN:VEVENT
+UID:edc5d51a029fe774002581b82ae0fc4e@poster.kultureouest.fr
+DTSTAMP:20270110T110000Z
+LAST-MODIFIED:20270110T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270110T120000
+DTEND;TZID=Europe/Paris:20270110T123000
+SUMMARY:📣 Post réseaux : Repas & après-midi dansante à Saint-Just-Luzac
+DESCRIPTION:Repas & après-midi dansante à Saint-Just-Luzac\, jeudi 14 janvier 2027 (Auberge des Marais\, 9 place Eugène Papin\, 30 € re
+END:VEVENT
+BEGIN:VEVENT
 UID:b2c6803d2423eb3964f0dec29547fd10@poster.kultureouest.fr
 DTSTAMP:20270111T110000Z
 LAST-MODIFIED:20270111T110000Z
