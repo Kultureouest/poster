@@ -1862,6 +1862,16 @@ SUMMARY:📣 Post réseaux : Vide ta chambre « Bourse à l'enfance » à Soubis
 DESCRIPTION:Vide ta chambre « Bourse à l'enfance » à Soubise (dimanche 10 janvier 2027\, 9h à 18h\, salle des fêtes\, APE Soubise)
 END:VEVENT
 BEGIN:VEVENT
+UID:45a30f29f0f567a37de1f4346eed1d43@poster.kultureouest.fr
+DTSTAMP:20270103T110000Z
+LAST-MODIFIED:20270103T110000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270103T120000
+DTEND;TZID=Europe/Paris:20270103T123000
+SUMMARY:📣 Post réseaux : POP-UP littérature ado et young adult à La Rochelle
+DESCRIPTION:POP-UP littérature ado et young adult à La Rochelle\, du 6 au 9 janvier 2027 (Médiathèque Michel-Crépeau et Librairie Gré
+END:VEVENT
+BEGIN:VEVENT
 UID:87eb02f40b399128001fa8f1761d0c47@poster.kultureouest.fr
 DTSTAMP:20270104T170000Z
 LAST-MODIFIED:20270104T170000Z
