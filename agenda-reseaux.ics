@@ -1842,6 +1842,16 @@ SUMMARY:✅ Publié : Brocante de l'Arsenal : un nouveau rendez-vous mensuel à 
 DESCRIPTION:Un nouveau rendez-vous chiné à souhait vient d'éclore sur les quais de Rochefort.
 END:VEVENT
 BEGIN:VEVENT
+UID:587af3dc4715e1ec5f2859d94c95ba76@poster.kultureouest.fr
+DTSTAMP:20270102T050000Z
+LAST-MODIFIED:20270102T050000Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Paris:20270102T060000
+DTEND;TZID=Europe/Paris:20270102T063000
+SUMMARY:📣 Post réseaux : Soirée années 60\, 70\, 80 à Saint-Hippolyte
+DESCRIPTION:Soirée années 60\, 70\, 80 à Saint-Hippolyte\, samedi 9 janvier 2027\, 20h à 1h (salle des fêtes\, Chauffe Gambettes avec DJ 
+END:VEVENT
+BEGIN:VEVENT
 UID:b0bcb9fbb086f497cbe55b36439135ea@poster.kultureouest.fr
 DTSTAMP:20270102T110000Z
 LAST-MODIFIED:20270102T110000Z
