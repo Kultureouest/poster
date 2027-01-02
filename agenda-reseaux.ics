@@ -1823,12 +1823,12 @@ DESCRIPTION:Il y a 20 ans\, Nouvel An 2007 : 10 souvenirs d'ici et d'ailleurs �
 END:VEVENT
 BEGIN:VEVENT
 UID:24ea644e452e661796770dccdce47639@poster.kultureouest.fr
-DTSTAMP:20270101T110000Z
-LAST-MODIFIED:20270101T110000Z
-SEQUENCE:0
+DTSTAMP:20270101T110100Z
+LAST-MODIFIED:20270101T110100Z
+SEQUENCE:1
 DTSTART;TZID=Europe/Paris:20270101T120000
 DTEND;TZID=Europe/Paris:20270101T123000
-SUMMARY:📣 Post réseaux : Reel Corderie Royale — atelier du commettage
+SUMMARY:✅ Publié : Reel Corderie Royale — atelier du commettage
 DESCRIPTION:Reel Corderie Royale : atelier du commettage\, derniers jours avant la fermeture annuelle (visite 2 et 3 janvier)
 END:VEVENT
 BEGIN:VEVENT
